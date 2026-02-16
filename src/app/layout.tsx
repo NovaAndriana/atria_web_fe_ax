@@ -9,6 +9,7 @@ import { Metadata } from "next";
 import { getLocale, getMessages, getTranslations } from "next-intl/server";
 import Script from "next/script";
 import { GoogleTagManager } from '@next/third-parties/google'
+import FacebookPixel from "../components/metadata/FacebookPixel";
 
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
@@ -73,6 +74,7 @@ export default async function RootLayout({ children }: Props) {
         <RootProvider messages={messages} locale={locale}>
           {children}
         </RootProvider>
+        <FacebookPixel />
         <GoogleAnalytics gaId="G-GRLN9SBD3X" />
         <Script id="fb-pixel" strategy="afterInteractive">
           {`
