@@ -1,0 +1,1450 @@
+{
+  "Website": {
+    "title": "Atria E-Commerce | Beli Furnitur Premium Online"
+  },
+  "Navbar": {
+    "storePicker": {
+      "storeLabel": "Belanja di",
+      "selectStore": "Pilih Lokasi Toko",
+      "geolocationUnsupported": "Geolocation tidak didukung oleh browser ini",
+      "locationError": "Gagal mendapatkan lokasi",
+      "locationDenied": "Akses lokasi ditolak. Aktifkan izin lokasi.",
+      "locationUnavailable": "Informasi lokasi tidak tersedia.",
+      "locationTimeout": "Waktu tunggu lokasi habis.",
+      "searchingLocation": "Mencari lokasi Anda...",
+      "locationPermissionNote": "Pastikan izin lokasi telah diaktifkan",
+      "nearestStoreSuccess": "Toko terdekat berhasil ditemukan!",
+      "shoppingAt": "Anda sekarang berbelanja di {storeName}",
+      "nearestStoreError": "Gagal menemukan toko terdekat",
+      "manualStoreSelection": "Silakan pilih toko manual atau coba lagi.",
+      "searchPlaceholder": "Cari Lokasi Toko...",
+      "storeNotFound": "Toko tidak di temukan.",
+      "clearStore": "Hapus Toko",
+      "selectNearest": "Pilih Lokasi Terdekat",
+      "findStore": "Temukan toko dari lokasi Anda",
+      "loadingStores": "Memuat Toko...",
+      "searching": "Mencari..."
+    },
+    "productSearch": {
+      "searchErrorTitle": "Terjadi Kesalahan",
+      "searchErrorDescription": "Gagal memuat hasil. Silakan coba lagi.",
+      "noProductsFoundTitle": "Produk Tidak Ditemukan",
+      "noProductsFoundDescription": "Kami tidak dapat menemukan hasil untuk \"{query}\".",
+      "startSearchTitle": "Mulai Mencari Produk",
+      "startSearchDescription": "Ketik nama produk atau kategori yang Anda inginkan.",
+      "selectStoreWarning": "Pilih toko untuk melihat harga & stok yang akurat di lokasi Anda.",
+      "viewAllInCategory": "Lihat Semua ({totalItems}) di Kategori Ini",
+      "searchProductsPlaceholder": "Cari produk apa saja..."
+    },
+    "categoryTabs": {
+      "title": "Lihat Kategori",
+      "contents": {
+        "all": "Semua Kategori",
+        "home": "Beranda",
+        "bedroom": "Kamar Tidur",
+        "kids": "Ruang Anak",
+        "dining": "Ruang Makan",
+        "kitchen": "Ruang Dapur",
+        "living": "Ruang Tamu",
+        "office": "Ruang Kerja",
+        "accessories": "Aksesoris",
+        "mattress": "Kasur",
+        "commercial": "Ruang Umum",
+        "electronic": "Elektronik & Gadget"
+      }
+    },
+    "cart": {
+      "title": "Keranjang",
+      "emptyCart": "Keranjangmu kosong",
+      "continueShopping": "Lanjut Berbelanja"
+    }
+  },
+  "Common": {
+    "goBack": "Kembali",
+    "cancel": "Batal",
+    "noRating": "Belum ada rating",
+    "category": "Kategori",
+    "endsIn": "Berakhir Dalam",
+    "viewAll": "Lihat Semua"
+  },
+  "Footer": {
+    "brandDescription": "Furniture berkualitas tinggi dengan desain modern untuk rumah impian Anda.",
+    "followUs": "Ikuti Kami",
+    "facebookLabel": "Facebook",
+    "tiktokLabel": "TikTok",
+    "instagramLabel": "Instagram",
+    "headOfficeLabel": "Kantor Pusat:",
+    "officeAddress": "Jl. Lkr Luar Barat No.108, RT.3/RW.2, Kembangan Selatan, Jakarta Barat 11610",
+    "phoneNumber": "0817 5556 99",
+    "website": "atria.co.id",
+    "supportSectionTitle": "Dukungan & Layanan",
+    "companyProfile": "Profil Perusahaan",
+    "contactUs": "Hubungi Kami",
+    "deliveryPolicy": "Kebijakan Pengiriman",
+    "shoppingSectionTitle": "Belanja di Atria",
+    "atriaStore": "Toko Atria",
+    "companySectionTitle": "Informasi Perusahaan",
+    "generalTerms": "Ketentuan Umum",
+    "termsAndConditions": "Syarat & Ketentuan",
+    "privacyPolicy": "Kebijakan Privasi",
+    "paymentMethodsTitle": "Metode Pembayaran:",
+    "installmentPlan": "Cicilan 0% s/d 24 Bulan",
+    "freeInstallment": "GRATIS Cicilan 3x*",
+    "termsNote": "*Syarat dan ketentuan berlaku. Hubungi customer service untuk informasi lebih lanjut.",
+    "copyrightNotice": "© 2024-{year} Atria. All rights reserved.",
+    "tagline": "Made with ❤️ for better living",
+    "reseller": "Affiliate"
+  },
+  "Pages": {
+    "notifications": {
+      "title": "Notifikasi",
+      "errorTitle": "Gagal Memuat Notifikasi",
+      "errorDescription": "Kami tidak dapat mengambil notifikasi Anda saat ini. Silakan coba lagi.",
+      "retryButton": "Coba Lagi",
+      "emptyTitle": "Belum Ada Notifikasi",
+      "emptyDescription": "Semua sudah terbaca! Kami akan memberitahu Anda jika ada sesuatu yang baru.",
+      "startShopping": "Mulai Belanja",
+      "markAllAsRead": "Tandai semua sebagai dibaca",
+      "markingAsRead": "Menandai sebagai dibaca..."
+    },
+    "promoDetail": {
+      "title": "Promo Detail",
+      "showing": "Menampilkan",
+      "backToHome": "Kembali ke Beranda",
+      "promoNotAvailableInStore": "Produk promo tidak tersedia.",
+      "products": "produk",
+      "sortBy": "Urutkan berdasarkan",
+      "sortOptions": {
+        "featured": "Terbaru"
+      },
+      "flashSaleActive": "Sedang Berlangsung",
+      "flashSaleUpcoming": "Akan Datang",
+      "flashSaleEnded": "Telah Berakhir",
+      "endsIn": "Berakhir dalam",
+      "startsIn": "Dimulai dalam",
+      "promoHasEnded": "Promosi ini telah berakhir",
+      "checkOtherPromos": "Silakan lihat promosi kami lainnya yang tersedia."
+    },
+    "login": {
+      "title": "Masuk atau daftar",
+      "googleLabel": "Lanjutkan dengan Google",
+      "or": "atau",
+      "fullName": "Name Lengkap",
+      "fullNamePlaceholder": "Masukan nama lengkap",
+      "emailOrPhone": "Email atau Nomor Telepon",
+      "chooseStore": "Pilih Toko",
+      "login": "Masuk",
+      "continue": "Lanjutkan",
+      "alreadyHaveAccount": "Sudah punya akun? Masuk",
+      "notHaveAccount": "Belum punya akun? Daftar",
+      "verifyAccount": "Verifikasi Akun",
+      "enterOtp": "Masukkan 6 digit kode yang dikirim ke",
+      "chooseStoreFirst": "Silahkan pilih toko terlebih dahulu",
+      "userAlreadyExist": "Email atau telepon sudah terdaftar. Silakan masuk",
+      "userNotExist": "Pengguna tidak ditemukan. Silakan daftar terlebih dahulu",
+      "mustFillEmailPhone": "Email atau nomor telepon wajib diisi",
+      "correctEmailPhone": "Tolong masukan email atau nomor yang benar",
+      "mustFillFullname": "Name lengkap wajib di isi saat registrasi"
+    },
+    "home": {
+      "flashSale": {
+        "desc": "Promo terbatas hanya untuk kamu!"
+      },
+      "features": {
+        "installments": {
+          "title": "Keunggulan",
+          "description": "Tanpa Kartu Kredit"
+        },
+        "freeShopping": {
+          "title": "Pembayaran (Installment Bank & Financing)",
+          "description": "Belanja pakai reward/pin"
+        },
+        "bankPromo": {
+          "title": "Asuransi & Garansi",
+          "description": "Diskon, Cashback, Tiering"
+        },
+        "applyWinPrize": {
+          "title": "Keanggotaan",
+          "description": "Tabungan, Kartu Kredit, Membership"
+        }
+      },
+      "promoTabs": {
+        "specialPromo": "Promo Spesial",
+        "newest": "Produk Terbaru",
+        "bundlingSale": "Produk Cashback"
+      },
+      "sections": {
+        "categories": {
+          "title": "Belanja Sesuai Kategori"
+        },
+        "features": {
+          "title": "Penawaran Khusus dari Atria",
+          "buttonText": "Lihat Detail"
+        }
+      },
+      "recommendedProducts": {
+        "title": "Produk Untukmu",
+        "loadMore": "Muat Lebih Banyak"
+      }
+    },
+    "products": {
+      "search": {
+        "noResults": "Tidak ada hasil pencarian",
+        "noResultsDescription": "Kami tidak dapat menemukan hasil untuk pencarian Anda. Silakan coba lagi dengan kata kunci yang berbeda.",
+        "backToHome": "Kembali ke Beranda"
+      },
+      "filterSidebar": {
+        "title": "Filter",
+        "clear": "Bersihkan",
+        "productName": "Cari Produk",
+        "priceRange": "Harga",
+        "availability": "Ketersediaan"
+      }
+    },
+    "productDetail": {
+      "breadcrumb": {
+        "home": "Beranda"
+      },
+      "status": {
+        "inStock": "Stok Tersedia",
+        "outOfStock": "Stok Habis"
+      },
+      "pricing": {
+        "save": "Hemat {percentage}%"
+      },
+      "quantity": {
+        "available": "{quantity} produk tersedia",
+        "notAvailable": "Tidak tersedia",
+        "decrease": "Kurangi jumlah",
+        "increase": "Tambah jumlah"
+      },
+      "actions": {
+        "addToCart": "Tambah ke Keranjang",
+        "adding": "Menambahkan...",
+        "outOfStock": "Stok Habis",
+        "notAvailable": "Tidak Tersedia",
+        "addToWishlist": "Wishlist",
+        "removeFromWishlist": "Wishlist",
+        "addingToWishlist": "Menambahkan...",
+        "removingFromWishlist": "Menghapus...",
+        "shareProduct": "Bagikan",
+        "shareCatalog": "Bagikan Katalog",
+        "delete": "Hapus Katalog",
+        "disburseCommission": "Cairkan Komisi"
+      },
+      "info": {
+        "sku": "SKU",
+        "store": "Toko",
+        "categories": "Kategori"
+      },
+      "installments": {
+        "regularTitlePrefix": "Kartu kredit dengan",
+        "regularType": "Cicilan Ringan",
+        "regularTitleMiddle": "hingga",
+        "regularTitleSuffix": "bulan mulai dari",
+        "regularTitleEnd": "/ bulan",
+        "zeroTitlePrefix": "Kartu Kredit dengan",
+        "zeroType": "Cicilan 0%",
+        "zeroTitleMiddle": "mulai dari",
+        "zeroTitleEnd": "/ bulan",
+        "fullPaymentTitlePrefix": "Full Payment untuk semua kartu kredit berlogo",
+        "fullPaymentTitleMiddle": "dan",
+        "fullPaymentTitleSuffix": " ",
+        "fullPaymentDescription": "Pembayaran penuh tanpa Cicilan untuk semua jenis kartu kredit:",
+        "fullPaymentNote": "* Syarat dan ketentuan berlaku.",
+        "withoutCreditCardInstallment": "Cicilan Tanpa Kartu Kredit",
+        "notAvailable": "Tidak tersedia",
+        "selectedOption": "Opsi Pembayaran Terpilih",
+        "noImage": "Tidak Ada Gambar"
+      },
+      "messages": {
+        "productNotFound": "Produk yang kamu cari tidak tersedia di toko ini. Coba hubungi admin jika terjadi kesalahan",
+        "sessionInvalid": "Sesi tidak valid. Silakan muat ulang halaman.",
+        "addedToCart": "\"{productName}\" ditambahkan ke keranjang!",
+        "quantityExceeded": "Jumlah produk melebihi stok.",
+        "addToCartFailed": "Gagal menambahkan produk. Periksa koneksi Anda.",
+        "invalidServerResponse": "Gagal menambahkan produk. Respons server tidak valid."
+      },
+      "detailsTabs": {
+        "description": "Deskripsi",
+        "specifications": "Info Produk",
+        "reviews": "Ulasan",
+        "noDescription": "Tidak ada deskripsi",
+        "noProductInfo": "Tidak ada info produk",
+        "noReviews": "Tidak ada ulasan"
+      },
+      "description": {
+        "readMore": "Baca Selengkapnya",
+        "readLess": "Baca Lebih Sedikit"
+      },
+      "relatedProducts": {
+        "title": "Kamu Mungkin Juga Suka",
+        "noProductsTitle": "Tidak Ada Produk Terkait",
+        "noProductsDescription": "Kami tidak dapat menemukan produk terkait saat ini."
+      },
+      "share": {
+        "title": "Bagikan Produk",
+        "description": "Siapapun dengan tautan ini akan dapat melihat produk ini.",
+        "copy": "Salin",
+        "copied": "Tautan berhasil disalin!",
+        "copyFailed": "Gagal menyalin tautan. Silakan coba lagi.",
+        "orVia": "Atau bagikan melalui",
+        "facebook": "Facebook",
+        "telegram": "Telegram",
+        "whatsapp": "WhatsApp"
+      }
+    },
+    "checkout": {
+      "title": "Checkout",
+      "subtitle": "Lengkapi informasi pengiriman dan pembayaran Anda",
+      "loading": "Memuat checkout...",
+      "emptyCart": "Keranjang Anda kosong",
+      "redirectingToCart": "Mengarahkan ke keranjang...",
+
+      "addressSection": {
+        "title": "Alamat Pengiriman",
+        "selectAddress": "Pilih alamat pengiriman",
+        "addNewAddress": "Tambah Alamat Baru",
+        "editAddress": "Edit Alamat",
+        "deleteAddress": "Hapus Alamat",
+        "setAsDefault": "Jadikan alamat utama",
+        "defaultBadge": "Utama",
+        "recipientName": "Nama Penerima",
+        "phoneNumber": "Nomor Telepon",
+        "fullAddress": "Alamat Lengkap",
+        "city": "Kota",
+        "province": "Provinsi",
+        "postalCode": "Kode Pos"
+      },
+
+      "addAddressDialog": {
+        "title": "Tambah Alamat Baru",
+        "stepBasicInfo": "Info Dasar",
+        "stepBasicInfoDesc": "Nama dan kontak penerima",
+        "stepAddress": "Alamat",
+        "stepAddressDesc": "Detail alamat pengiriman",
+        "stepLocation": "Lokasi",
+        "stepLocationDesc": "Konfirmasi di peta",
+
+        "labels": {
+          "home": "Rumah",
+          "office": "Kantor",
+          "dormitory": "Kost",
+          "other": "Lainnya"
+        },
+
+        "form": {
+          "addressLabel": "Label Alamat",
+          "addressLabelRequired": "Label Alamat *",
+          "recipientName": "Nama Penerima",
+          "recipientNameRequired": "Nama Penerima *",
+          "recipientNamePlaceholder": "Masukkan nama penerima",
+          "phoneNumber": "Nomor Telepon",
+          "phoneNumberRequired": "Nomor Telepon *",
+          "phoneNumberPlaceholder": "Contoh: 08123456789",
+          "streetAddress": "Alamat Jalan",
+          "streetAddressRequired": "Alamat Jalan *",
+          "streetAddressPlaceholder": "Contoh: Jl. Sudirman No. 123",
+          "detailAddress": "Detail Alamat",
+          "detailAddressPlaceholder": "RT/RW, Blok, Lantai, dll",
+          "city": "Kota/Kabupaten",
+          "cityRequired": "Kota/Kabupaten *",
+          "cityPlaceholder": "Contoh: Jakarta Pusat",
+          "province": "Provinsi",
+          "provinceRequired": "Provinsi *",
+          "provincePlaceholder": "Contoh: DKI Jakarta",
+          "postalCode": "Kode Pos",
+          "postalCodeRequired": "Kode Pos *",
+          "postalCodePlaceholder": "Contoh: 10220",
+          "setAsDefault": "Jadikan alamat utama"
+        },
+
+        "mapSearch": {
+          "title": "Cari Lokasi di Peta",
+          "placeholder": "Cari alamat atau tempat...",
+          "searching": "Mencari...",
+          "locationSelected": "Lokasi Dipilih",
+          "selectFromResults": "Pilih lokasi dari hasil pencarian",
+          "searchPrompt": "Cari alamat di atas untuk memilih lokasi"
+        },
+
+        "buttons": {
+          "back": "Kembali",
+          "next": "Lanjut",
+          "saveAddress": "Simpan Alamat"
+        }
+      },
+
+      "deliverySection": {
+        "title": "Opsi Pengiriman",
+        "standard": {
+          "title": "Pengiriman Standar",
+          "duration": "3-5 hari kerja"
+        },
+        "express": {
+          "title": "Pengiriman Express",
+          "duration": "1-2 hari kerja"
+        }
+      },
+
+      "paymentSection": {
+        "title": "Metode Pembayaran",
+        "popular": "Populer",
+        "ewallet": "E-Wallet",
+        "bank": "Transfer Bank",
+        "retail": "Retail",
+        "adminFee": "Biaya admin: {fee}"
+      },
+
+      "paymentTypeSection": {
+        "title": "Jenis Pembayaran",
+        "fullPayment": {
+          "title": "Bayar Penuh",
+          "description": "Bayar langsung tanpa biaya tambahan",
+          "recommended": "Rekomendasi"
+        },
+        "installment": {
+          "title": "Cicilan",
+          "description": "Bayar dalam beberapa bulan dengan cicilan tetap",
+          "zeroInterest": "Mulai dari 0% bunga"
+        },
+        "selectInstallmentPlan": "Pilih Paket Cicilan",
+        "zeroInterestPlans": "Cicilan 0% Bunga",
+        "regularPlans": "Cicilan Reguler",
+
+        "installmentCard": {
+          "perMonth": "Per bulan:",
+          "interest": "Bunga:",
+          "additionalCost": "Biaya tambahan:",
+          "zeroInterestBadge": "0%",
+          "popularBadge": "Populer"
+        }
+      },
+
+      "notesSection": {
+        "title": "Catatan Pesanan",
+        "placeholder": "Tambahkan catatan khusus untuk pesanan Anda...",
+        "characterCount": "{current}/{max} karakter"
+      },
+
+      "orderSummary": {
+        "title": "Ringkasan Pesanan",
+        "items": "item",
+        "subtotal": "Subtotal ({count} item)",
+        "voucherDiscount": "Diskon Voucher",
+        "pointsDiscount": "Diskon Poin",
+        "shippingFee": "Ongkos Kirim",
+        "insuranceFee": "Asuransi Pengiriman",
+        "serviceFee": "Biaya Layanan",
+        "paymentFee": "Biaya Pembayaran",
+        "vat": "VAT (11%)",
+        "total": "Total",
+
+        "points": {
+          "usePoints": "Gunakan Poin ({points})",
+          "pointsToEarn": "Poin yang akan didapat",
+          "earnedPoints": "+{points}"
+        },
+
+        "security": {
+          "title": "Transaksi Aman",
+          "description": "Data pembayaran Anda dilindungi dengan enkripsi SSL 256-bit"
+        }
+      },
+
+      "buttons": {
+        "proceedToPayment": "Lanjut ke Pembayaran",
+        "processing": "Memproses..."
+      },
+
+      "messages": {
+        "completeAddressAndPayment": "Mohon lengkapi alamat pengiriman dan metode pembayaran",
+        "selectInstallmentPlan": "Mohon pilih paket cicilan",
+        "addressRequired": "Alamat pengiriman wajib dipilih",
+        "paymentMethodRequired": "Metode pembayaran wajib dipilih",
+        "noItems": "Keranjang Anda kosong. Silakan tambahkan produk ke keranjang terlebih dahulu.",
+        "backToCart": "Kembali ke Keranjang",
+        "paymentConfirmationInfo": "Mohon tunggu hingga 10 menit untuk konfirmasi pembayaran setelah transaksi selesai. Jika status tidak diperbarui, silakan hubungi admin."
+      },
+
+      "validation": {
+        "step1": {
+          "recipientNameRequired": "Nama penerima wajib diisi",
+          "phoneRequired": "Nomor telepon wajib diisi",
+          "labelRequired": "Label alamat wajib dipilih"
+        },
+        "step2": {
+          "addressRequired": "Alamat jalan wajib diisi",
+          "cityRequired": "Kota wajib diisi",
+          "provinceRequired": "Provinsi wajib diisi",
+          "postalCodeRequired": "Kode pos wajib diisi"
+        },
+        "step3": {
+          "locationRequired": "Lokasi wajib dipilih"
+        }
+      }
+    },
+
+    "paymentPage": {
+      "title": "Pilih Metode Pembayaran",
+      "subtitle": "Pilih pembayaran penuh atau cicilan sesuai kebutuhan Anda",
+      "backButton": "Kembali",
+      "paymentTypes": {
+        "title": "Jenis Pembayaran",
+        "full": {
+          "title": "Bayar Penuh",
+          "description": "Bayar langsung tanpa biaya tambahan",
+          "recommended": "Rekomendasi",
+          "savings": "Hemat {amount} dari cicilan"
+        },
+        "installment": {
+          "title": "Cicilan",
+          "description": "Bayar dalam beberapa bulan dengan cicilan tetap",
+          "zeroInterest": "Mulai 0% bunga",
+          "startingFrom": "Mulai dari {amount}/bulan"
+        }
+      },
+      "installmentPlans": {
+        "title": "Pilihan Cicilan",
+        "zeroInterest": "Cicilan 0% Bunga",
+        "regular": "Cicilan Reguler",
+        "perMonth": "Per bulan:",
+        "total": "Total:",
+        "interestRate": "Bunga per bulan:",
+        "processingFee": "Biaya admin:",
+        "savings": "Hemat:",
+        "additionalCost": "Biaya tambahan:",
+        "monthlyPayment": "Cicilan per bulan:",
+        "totalPayment": "Total {tenure} bulan:",
+        "zeroInterestBadge": "0% Bunga",
+        "popularBadge": "Populer"
+      },
+      "termsAndConditions": {
+        "title": "Syarat & Ketentuan",
+        "items": [
+          "Cicilan hanya berlaku untuk kartu kredit yang memenuhi syarat",
+          "Bunga dan biaya admin sesuai ketentuan bank penerbit",
+          "Pembayaran cicilan akan dipotong otomatis setiap bulan",
+          "Cicilan tidak dapat dibatalkan setelah transaksi berhasil"
+        ]
+      },
+      "buttons": {
+        "payInstallment": "Bayar Cicilan",
+        "payFull": "Bayar {amount}",
+        "processing": "Memproses Pembayaran...",
+        "proceedToPayment": "Lanjut ke Pembayaran"
+      },
+      "security": {
+        "title": "Transaksi Aman",
+        "description": "Data pembayaran Anda dilindungi dengan enkripsi SSL 256-bit"
+      },
+      "messages": {
+        "productNotFound": "Produk yang kamu cari tidak tersedia. Coba hubungi admin jika terjadi kesalahan",
+        "sessionInvalid": "Sesi tidak valid. Silakan muat ulang halaman.",
+        "addedToCart": "\"{productName}\" ditambahkan ke keranjang!",
+        "quantityExceeded": "Jumlah produk melebihi stok.",
+        "addToCartFailed": "Gagal menambahkan produk. Periksa koneksi Anda.",
+        "invalidServerResponse": "Gagal menambahkan produk. Respons server tidak valid."
+      },
+      "detailsTabs": {
+        "description": "Deskripsi",
+        "specifications": "Info Produk",
+        "reviews": "Ulasan",
+        "noDescription": "Tidak ada deskripsi",
+        "noProductInfo": "Tidak ada info produk",
+        "noReviews": "Tidak ada ulasan"
+      },
+      "relatedProducts": {
+        "title": "Kamu Mungkin Juga Suka",
+        "noProductsTitle": "Tidak Ada Produk Terkait",
+        "noProductsDescription": "Kami tidak dapat menemukan produk terkait saat ini."
+      }
+    },
+    "userSettings": {
+      "title": "Pengaturan Pengguna",
+      "subtitle": "Kelola pengaturan akun dan preferensi Anda",
+      "tabs": {
+        "profile": "Informasi Pribadi",
+        "addresses": "Alamat",
+        "payments": "Metode Pembayaran",
+        "notifications": "Notifikasi",
+        "security": "Keamanan & Privasi",
+        "preferences": "Preferensi"
+      },
+      "profile": {
+        "title": "Informasi Pribadi",
+        "subtitle": "Perbarui detail pribadi dan informasi profil Anda",
+        "editProfile": "Edit Profil",
+        "saveChanges": "Simpan Perubahan",
+        "changePhoto": "Ubah Foto",
+        "photoRequirements": "JPG, PNG. Maksimal 1MB",
+        "fullName": "Nama Lengkap",
+        "emailAddress": "Alamat Email",
+        "phoneNumber": "Nomor Telepon",
+        "dateOfBirth": "Tanggal Lahir",
+        "totalOrders": "Total Pesanan",
+        "totalSpent": "Total Pembelian",
+        "rewardPoints": "Poin Reward",
+        "memberSince": "Member sejak",
+        "balance": "Saldo",
+        "points": "Poin"
+      },
+      "addresses": {
+        "title": "Alamat Pengiriman",
+        "subtitle": "Kelola alamat pengiriman untuk checkout yang lebih cepat",
+        "addNewAddress": "Tambah Alamat Baru",
+        "default": "Utama",
+        "edit": "Edit",
+        "delete": "Hapus"
+      },
+      "payments": {
+        "title": "Metode Pembayaran",
+        "subtitle": "Kelola metode pembayaran untuk transaksi yang aman",
+        "addPaymentMethod": "Tambah Metode Pembayaran",
+        "default": "Utama",
+        "edit": "Edit",
+        "delete": "Hapus"
+      },
+      "notifications": {
+        "title": "Preferensi Notifikasi",
+        "subtitle": "Pilih cara Anda ingin menerima notifikasi",
+        "orderUpdates": "Update Pesanan",
+        "orderUpdatesDesc": "Dapatkan notifikasi tentang perubahan status pesanan",
+        "promotions": "Promosi & Penawaran",
+        "promotionsDesc": "Terima penawaran khusus dan diskon",
+        "newsletter": "Newsletter",
+        "newsletterDesc": "Tetap update dengan berita dan produk terbaru",
+        "notificationChannels": "Saluran Notifikasi",
+        "smsNotifications": "Notifikasi SMS",
+        "smsNotificationsDesc": "Terima notifikasi melalui SMS",
+        "emailNotifications": "Notifikasi Email",
+        "emailNotificationsDesc": "Terima notifikasi melalui email"
+      },
+      "security": {
+        "title": "Keamanan & Privasi",
+        "subtitle": "Kelola pengaturan keamanan dan privasi akun Anda",
+        "changePassword": "Ubah Kata Sandi",
+        "changePasswordDesc": "Perbarui kata sandi untuk menjaga keamanan akun",
+        "twoFactorAuth": "Otentikasi Dua Faktor",
+        "twoFactorAuthDesc": "Tambahkan lapisan keamanan ekstra untuk akun Anda",
+        "enable2FA": "Aktifkan 2FA",
+        "loginActivity": "Aktivitas Login",
+        "loginActivityDesc": "Tinjau aktivitas login terbaru Anda",
+        "viewActivity": "Lihat Aktivitas"
+      },
+      "preferences": {
+        "title": "Preferensi",
+        "subtitle": "Sesuaikan pengalaman berbelanja Anda",
+        "language": "Bahasa",
+        "languageDesc": "Pilih bahasa yang Anda inginkan",
+        "currency": "Mata Uang",
+        "currencyDesc": "Atur mata uang pilihan untuk harga",
+        "wishlist": "Wishlist",
+        "wishlistDesc": "Kelola item yang disimpan dan wishlist",
+        "viewWishlist": "Lihat Wishlist"
+      },
+      "actions": {
+        "signOut": "Keluar",
+        "settingsSaved": "Pengaturan berhasil disimpan!"
+      }
+    },
+
+    "userDashboard": {
+      "title": "Dashboard Pengguna",
+      "navigation": {
+        "accountSettings": "Pengaturan Akun",
+        "myProfile": "Profil Saya",
+        "purchase": "Pembelian",
+        "address": "Alamat",
+        "wishlist": "Wishlist",
+        "voucher": "Voucher",
+        "coupon": "Kupon",
+        "purchaseHistory": "Pembelian",
+        "pendingPayment": "Pembayaran",
+        "trackOrder": "Lacak Pesanan",
+        "membership": "Membership",
+        "signOut": "Keluar",
+        "resellerStore": "Toko Reseller",
+        "notifications": "Notifikasi",
+        "resellerTransaction": "Transaksi Reseller",
+        "resellerBankAccounts": "Rekening Bank Reseller"
+      },
+      "userSummary": {
+        "memberSince": "Member sejak",
+        "balance": "Saldo",
+        "points": "Poin",
+        "member": "Member",
+        "vouchers": "Voucher",
+        "coupons": "Kupon",
+        "resellerBalance": "Saldo Reseller"
+      },
+      "memberTier": {
+        "silver": "Silver",
+        "gold": "Gold",
+        "platinum": "Platinum",
+        "nonMember": "Non-Member",
+        "nonMemberDescription": "Jadilah member untuk menikmati manfaat ekslusif"
+      },
+      "recommendedProducts": {
+        "loadMore": "Muat Lebih Banyak"
+      }
+    },
+
+    "wishlist": {
+      "title": "Wishlist Saya",
+      "subtitle": "{count} item disimpan untuk nanti",
+      "emptyTitle": "Wishlist Anda kosong",
+      "emptyDescription": "Simpan item yang Anda sukai ke wishlist dan jangan sampai kehilangan jejak mereka.",
+      "startShopping": "Mulai Berbelanja",
+      "clearAll": "Hapus Semua",
+      "searchPlaceholder": "Cari wishlist...",
+      "loginRequired": "Login Diperlukan",
+      "loginDescription": "Silakan login untuk melihat wishlist dan menyimpan item favorit Anda.",
+      "loginButton": "Login",
+      "errorTitle": "Terjadi kesalahan",
+      "errorDescription": "Kami tidak dapat memuat wishlist Anda. Silakan coba lagi.",
+      "retryButton": "Coba Lagi",
+      "filters": {
+        "category": "Kategori",
+        "sortBy": "Urutkan berdasarkan",
+        "allCategories": "Semua Kategori",
+        "sortOptions": {
+          "newest": "Terbaru",
+          "oldest": "Terlama",
+          "priceLow": "Harga: Rendah ke Tinggi",
+          "priceHigh": "Harga: Tinggi ke Rendah",
+          "name": "Nama: A ke Z"
+        }
+      },
+      "viewMode": {
+        "grid": "Tampilan Grid",
+        "list": "Tampilan List"
+      },
+      "results": "Menampilkan {filtered} dari {total} item",
+      "noResults": "Tidak ada item yang cocok dengan filter saat ini.",
+      "outOfStock": "Stok Habis",
+      "actions": {
+        "addToCart": "Tambah ke Keranjang",
+        "removeFromWishlist": "Hapus dari Wishlist"
+      },
+      "removing": "Menghapus..."
+    },
+
+    "voucher": {
+      "title": "Voucher Saya",
+      "subtitle": "Kelola voucher diskon dan kode promo Anda",
+      "searchPlaceholder": "Cari voucher...",
+      "filters": {
+        "category": "Kategori",
+        "allCategories": "Semua Kategori"
+      },
+      "tabs": {
+        "available": "Tersedia",
+        "used": "Digunakan",
+        "expired": "Kedaluwarsa"
+      },
+      "emptyState": {
+        "available": "Anda tidak memiliki voucher yang tersedia saat ini.",
+        "used": "Anda belum menggunakan voucher apapun.",
+        "expired": "Anda tidak memiliki voucher yang kedaluwarsa."
+      },
+      "details": {
+        "discount": "Diskon:",
+        "minPurchase": "Min. Pembelian:",
+        "maxDiscount": "Max. Diskon:",
+        "validUntil": "Berlaku Hingga:",
+        "usage": "Penggunaan:"
+      },
+      "actions": {
+        "copyCode": "Salin Kode",
+        "copied": "Disalin!",
+        "useNow": "Gunakan Sekarang"
+      },
+      "badges": {
+        "new": "Baru",
+        "expiringSoon": "Segera Berakhir",
+        "used": "Digunakan",
+        "expired": "Kedaluwarsa"
+      }
+    },
+
+    "coupon": {
+      "title": "Kupon Saya",
+      "subtitle": "Kelola kupon diskon dan kode promo Anda",
+      "searchPlaceholder": "Cari kupon...",
+      "filters": {
+        "category": "Kategori",
+        "allCategories": "Semua Kategori"
+      },
+      "tabs": {
+        "available": "Tersedia",
+        "used": "Digunakan",
+        "expired": "Kedaluwarsa"
+      },
+      "emptyState": {
+        "available": "Anda tidak memiliki kupon yang tersedia saat ini.",
+        "used": "Anda belum menggunakan kupon apapun.",
+        "expired": "Anda tidak memiliki kupon yang kedaluwarsa."
+      },
+      "details": {
+        "discount": "Diskon:",
+        "minPurchase": "Min. Pembelian:",
+        "maxDiscount": "Max. Diskon:",
+        "validUntil": "Berlaku Hingga:",
+        "usage": "Penggunaan:"
+      },
+      "actions": {
+        "copyCode": "Salin Kode",
+        "copied": "Disalin!",
+        "useNow": "Gunakan Sekarang"
+      },
+      "badges": {
+        "new": "Baru",
+        "expiringSoon": "Segera Berakhir",
+        "used": "Digunakan",
+        "expired": "Kedaluwarsa"
+      }
+    },
+
+    "purchaseHistory": {
+      "title": "Riwayat Pembelian",
+      "subtitle": "Lihat pesanan Anda sebelumnya dan statusnya.",
+      "searchPlaceholder": "Cari berdasarkan ID pesanan atau nama produk...",
+      "filters": {
+        "all": "Semua",
+        "packaging": "Dikemas",
+        "sending": "Dikirim",
+        "received": "Diterima",
+        "confirmed": "Dikonfirmasi",
+        "installment": "Instalasi",
+        "refunded": "Dikembalikan",
+        "refundCancel": "Batal Dikembalikan",
+        "preorder": "Pre-order",
+        "rejected": "Ditolak"
+      },
+      "status": {
+        "packaging": "Dikemas",
+        "sending": "Dikirim",
+        "received": "Diterima",
+        "confirmed": "Dikonfirmasi",
+        "installment": "Instalasi",
+        "refunded": "Dikembalikan",
+        "refundCancel": "Batal Dikembalikan",
+        "preorder": "Pre-order",
+        "rejected": "Ditolak"
+      },
+      "paymentId": "ID Pembayaran",
+      "orderId": "ID Pesanan",
+      "orderDate": "Tanggal Pesanan",
+      "orderTitle": "Pesanan",
+      "date": "Tanggal",
+      "total": "Total",
+      "totalAmount": "Total Pembayaran",
+      "timeRemaining": "Sisa Waktu",
+      "expired": "Kedaluwarsa",
+      "copied": "Tersalin!",
+      "contactAdmin": "Hubungi Admin",
+      "buyAgain": "Beli Lagi",
+      "buyAgainSoon": "Fitur beli lagi segera hadir!",
+      "viewDetails": "Lihat Detail",
+      "trackOrder": "Lacak Pesanan",
+      "cancelOrder": "Batalkan Pesanan",
+      "cancelOrderSoon": "Fitur batalkan pesanan segera hadir!",
+      "reorder": "Pesan Ulang",
+      "reorderSoon": "Fitur pesan ulang segera hadir!",
+      "confirmReceipt": "Konfirmasi Terima",
+      "confirmReceiptSoon": "Fitur konfirmasi terima segera hadir!",
+      "requestRefund": "Minta Refund",
+      "requestRefundSoon": "Fitur minta refund segera hadir!",
+      "requestInstallment": "Minta Instalasi",
+      "requestInstallmentSoon": "Fitur minta instalasi segera hadir!",
+      "giveReview": "Tulis Ulasan",
+      "loadMore": "Muat Lebih Banyak",
+      "remaining": "tersisa",
+      "showingAll": "Menampilkan semua pesanan",
+      "totalOrders": "total pesanan",
+      "noOrdersTitle": "Tidak Ada Riwayat Pembelian",
+      "noOrdersDescription": "Anda belum melakukan pembelian apa pun. Mulai belanja untuk melihat riwayat Anda di sini.",
+      "noMatchingPayments": "Tidak ada pesanan yang cocok",
+      "noMatchingDescription": "Tidak ada pesanan yang cocok dengan \"{query}\".",
+      "searchHint": "Anda dapat mencari berdasarkan:",
+      "searchFields": {
+        "orderId": "ID Pesanan",
+        "invoiceId": "ID Invoice",
+        "storeName": "Nama Toko",
+        "productName": "Nama Produk",
+        "totalAmount": "Total Pembayaran",
+        "status": "Status"
+      },
+      "dialogs": {
+        "cancel": "Batal",
+        "back": "Kembali",
+        "submitting": "Mengirim...",
+        "cancelOrder": {
+          "title": "Batalkan Pesanan",
+          "description": "Apakah Anda yakin ingin membatalkan pesanan {orderId}?",
+          "reasonLabel": "Alasan Pembatalan",
+          "reasonPlaceholder": "Mohon berikan alasan pembatalan pesanan ini...",
+          "reasonRequired": "Mohon berikan alasan pembatalan",
+          "confirm": "Batalkan Pesanan",
+          "success": "Pesanan berhasil dibatalkan",
+          "error": "Gagal membatalkan pesanan. Silakan coba lagi."
+        },
+        "confirmReceipt": {
+          "title": "Konfirmasi Penerimaan",
+          "description": "Konfirmasi bahwa Anda telah menerima pesanan {orderId}?",
+          "warning": "Setelah dikonfirmasi, Anda tidak dapat membatalkan tindakan ini.",
+          "confirm": "Konfirmasi Penerimaan",
+          "success": "Penerimaan pesanan berhasil dikonfirmasi",
+          "error": "Gagal mengkonfirmasi penerimaan. Silakan coba lagi."
+        },
+        "requestRefund": {
+          "title": "Minta Refund",
+          "description": "Minta refund untuk pesanan {orderId}?",
+          "reasonLabel": "Alasan Refund",
+          "reasonPlaceholder": "Mohon jelaskan mengapa Anda ingin refund...",
+          "reasonRequired": "Mohon berikan alasan refund",
+          "evidenceRequired": "Mohon mengunggah minimal 1 gambar atau sebuah video",
+          "imagesLabel": "Gambar Bukti",
+          "videoLabel": "Video Bukti",
+          "maxImagesError": "Anda dapat mengunggah maksimal 4 gambar",
+          "invalidVideoError": "Mohon pilih file video yang valid",
+          "videoCompressed": "Video berhasil dikompresi",
+          "compressionFailedError": "Gagal mengkompresi video. Mohon coba file yang lebih kecil",
+          "compressingVideo": "Mengkompresi video...",
+          "remove": "Hapus",
+          "confirm": "Minta Refund",
+          "success": "Permintaan refund berhasil dikirim",
+          "error": "Gagal mengirim permintaan refund. Silakan coba lagi."
+        },
+        "requestInstallment": {
+          "title": "Minta Instalasi",
+          "description": "Minta layanan instalasi untuk pesanan {orderId}?",
+          "step1Info": "Tim kami akan menghubungi Anda untuk menjadwalkan layanan instalasi.",
+          "continue": "Lanjutkan",
+          "selectDateTitle": "Pilih Tanggal Instalasi",
+          "selectDateDescription": "Pilih tanggal yang Anda inginkan untuk instalasi.",
+          "dateLabel": "Tanggal Instalasi yang Diinginkan",
+          "dateRequired": "Mohon pilih tanggal instalasi yang diinginkan",
+          "confirm": "Minta Instalasi",
+          "success": "Permintaan instalasi berhasil dikirim",
+          "error": "Gagal mengirim permintaan instalasi. Silakan coba lagi."
+        },
+        "giveReview": {
+          "title": "Tulis Ulasan Produk",
+          "description": "Bagikan pengalaman Anda dengan pesanan {orderId}",
+          "ratingLabel": "Rating Produk",
+          "ratingText": "Anda memberikan rating {rating} dari 5 bintang",
+          "ratingRequired": "Mohon pilih rating bintang",
+          "evidenceRequired": "Mohon mengunggah minimal 1 gambar atau sebuah video",
+          "reviewLabel": "Teks Ulasan",
+          "reviewPlaceholder": "Bagikan pendapat jujur Anda tentang produk ini...",
+          "reviewRequired": "Mohon tulis ulasan",
+          "imagesLabel": "Gambar Ulasan",
+          "videoLabel": "Video Ulasan",
+          "maxImagesError": "Anda dapat mengunggah maksimal 4 gambar",
+          "invalidVideoError": "Mohon pilih file video yang valid",
+          "videoCompressed": "Video berhasil dikompresi",
+          "compressionFailedError": "Gagal mengkompresi video. Mohon coba file yang lebih kecil",
+          "compressingVideo": "Mengkompresi video...",
+          "remove": "Hapus",
+          "confirm": "Kirim Ulasan",
+          "success": "Ulasan berhasil dikirim",
+          "error": "Gagal mengirim ulasan. Silakan coba lagi."
+        }
+      },
+      "items": "item"
+    },
+
+    "pendingPayment": {
+      "title": "Pembayaran Tertunda",
+      "subtitle": "Selesaikan pembayaran tertunda Anda sebelum kedaluwarsa.",
+      "paymentConfirmationInfo": "Mohon tunggu hingga 10 menit untuk konfirmasi pembayaran setelah transaksi selesai. Jika status tidak diperbarui, silakan hubungi admin.",
+      "searchPlaceholder": "Cari berdasarkan ID, invoice, toko, nama, telepon, atau nama produk...",
+      "filters": {
+        "all": "Semua",
+        "pending": "Tertunda",
+        "paid": "Dibayar",
+        "expired": "Kedaluwarsa"
+      },
+      "status": {
+        "pending": "Tertunda",
+        "expired": "Kedaluwarsa",
+        "adminConfirming": "Konfirmasi Admin"
+      },
+      "timeRemaining": "Sisa Waktu",
+      "expired": "Kedaluwarsa",
+      "paymentCode": "Kode Pembayaran",
+      "paymentId": "ID Pembayaran",
+      "orderId": "ID Pesanan",
+      "totalAmount": "Total Pembayaran",
+      "copyCode": "Salin Kode",
+      "copied": "Tersalin!",
+      "payNow": "Bayar Sekarang",
+      "viewInstructions": "Lihat Petunjuk",
+      "contactAdmin": "Hubungi Admin",
+      "seeDetail": "Lihat Detail",
+      "noPaymentsTitle": "Tidak Ada Pembayaran Tertunda",
+      "noPaymentsDescription": "Anda tidak memiliki pembayaran tertunda saat ini.",
+      "noMatchingPayments": "Tidak ada pembayaran yang cocok",
+      "noMatchingDescription": "Tidak ada pembayaran yang cocok dengan \"{query}\".",
+      "searchHint": "Anda dapat mencari berdasarkan:",
+      "searchFields": {
+        "paymentId": "ID Pembayaran",
+        "invoiceId": "ID Invoice",
+        "storeName": "Nama Toko",
+        "receiverName": "Nama Penerima",
+        "receiverPhone": "Telepon Penerima",
+        "totalAmount": "Total Pembayaran",
+        "productName": "Nama Produk"
+      },
+      "instructions": {
+        "title": "Petunjuk Pembayaran",
+        "atm": "ATM",
+        "internetBanking": "Internet Banking",
+        "mobileBanking": "Mobile Banking"
+      }
+    },
+
+    "orderDetail": {
+      "title": "Detail Pesanan",
+      "goBack": "Kembali",
+      "loading": "Memuat detail pesanan...",
+      "notFound": "Pesanan Tidak Ditemukan",
+      "notFoundDescription": "Maaf, kami tidak dapat menemukan detail untuk ID pesanan: {orderId}",
+      "backToHome": "Kembali ke Beranda",
+      "orderReceived": "Pesanan Anda {orderId} telah kami terima.",
+
+      "status": {
+        "pending": "Menunggu Pembayaran",
+        "processing": "Diproses",
+        "confirmed": "Pesanan Dikonfirmasi",
+        "shipped": "Dikirim",
+        "delivered": "Terkirim",
+        "cancelled": "Dibatalkan",
+        "expired": "Pembayaran Kedaluwarsa",
+        "waitingAdminConfirmation": "Menunggu Konfirmasi Admin"
+      },
+
+      "orderSummary": "Ringkasan Pesanan",
+      "orderId": "ID Pesanan",
+      "orderDate": "Tanggal Pesanan",
+      "paymentMethod": "Metode Pembayaran",
+      "paymentStatus": "Status Pembayaran",
+
+      "products": "Produk",
+      "quantity": "Qty",
+      "price": "Harga",
+      "subtotal": "Subtotal",
+      "discount": "Diskon",
+
+      "shippingAddress": "Alamat Pengiriman",
+      "receiverInfo": "Informasi Penerima",
+      "senderInfo": "Informasi Pengirim",
+      "shippingMethod": "Metode Pengiriman",
+
+      "priceBreakdown": "Rincian Harga",
+      "itemsSubtotal": "Subtotal Produk",
+      "shippingFee": "Biaya Pengiriman",
+      "serviceFee": "Biaya Layanan",
+      "vat": "PPN",
+      "totalPayment": "Total Pembayaran",
+
+      "storeInfo": "Informasi Toko",
+      "storeName": "Toko",
+
+      "orderType": {
+        "regular": "Pesanan Regular",
+        "preOrder": "Pre-Order",
+        "custom": "Pesanan Kustom"
+      },
+
+      "copyOrderId": "Salin ID Pesanan",
+      "copied": "Tersalin!",
+      "contactSupport": "Hubungi Dukungan",
+      "viewInvoice": "Lihat Invoice",
+      "trackOrder": "Lacak Pesanan"
+    },
+
+    "accountSettings": {
+      "title": "Pengaturan Akun",
+      "subtitle": "Kelola akun dan preferensi Anda",
+      "messages": {
+        "settingsSaved": "Pengaturan Anda berhasil disimpan.",
+        "errorSaving": "Terjadi kesalahan saat menyimpan pengaturan Anda."
+      },
+      "personalInfo": {
+        "title": "Informasi Pribadi",
+        "subtitle": "Perbarui detail pribadi Anda.",
+        "editProfile": "Ubah Profil",
+        "saveChanges": "Simpan Perubahan",
+        "saving": "Menyimpan...",
+        "changePhoto": "Ubah Foto",
+        "photoRequirements": "JPG, PNG, WEBP. Maks 2MB.",
+        "fullName": "Nama Lengkap",
+        "emailAddress": "Alamat Email",
+        "phoneNumber": "Nomor Telepon",
+        "dateOfBirth": "Tanggal Lahir",
+        "gender": "Jenis Kelamin",
+        "genderOptions": {
+          "male": "Pria",
+          "female": "Wanita",
+          "other": "Lainnya"
+        }
+      },
+      "userStats": {
+        "title": "Statistik Pengguna",
+        "subtitle": "Berikut adalah ringkasan aktivitas akun Anda.",
+        "membershipTier": "Tingkat Keanggotaan",
+        "points": "Poin",
+        "balance": "Saldo",
+        "totalOrders": "Total Pesanan",
+        "totalSpent": "Total Belanja"
+      }
+    },
+    "vouchers": {
+      "title": "Voucher Saya",
+      "subtitle": "Kelola voucher diskon dan kode promo Anda",
+      "minPurchase": "Min. pembelian",
+      "copy": "Salin",
+      "copiedToClipboard": "Kode voucher '{code}' berhasil disalin!",
+      "validUntil": "Berlaku hingga",
+      "expiredOn": "Kedaluwarsa pada",
+      "searchPlaceholder": "Cari voucher berdasarkan nama...",
+      "filters": {
+        "available": "Tersedia",
+        "expired": "Kedaluwarsa"
+      },
+      "noVouchersTitle": "Voucher Tidak Ditemukan",
+      "noVouchersDescription": "Anda tidak memiliki voucher saat ini. Periksa kembali nanti!",
+      "enterVoucherCode": "Silakan masukkan kode voucher",
+      "enterVoucherCodePlaceholder": "Masukkan kode voucher",
+      "addVoucher": "Tambah Voucher",
+      "searching": "Mencari...",
+      "voucherNotFound": "Voucher tidak ditemukan. Periksa kode dan coba lagi.",
+      "voucherFound": "Voucher Ditemukan!",
+      "discount": "Diskon",
+      "maxDiscount": "Max. Diskon",
+      "expired": "Kedaluwarsa",
+      "claimVoucher": "Klaim Voucher",
+      "claiming": "Mengklaim...",
+      "voucherClaimed": "Voucher '{title}' berhasil diklaim!",
+      "voucherClaimFailed": "Gagal mengklaim voucher. Silakan coba lagi."
+    },
+
+    "coupons": {
+      "title": "Kupon Saya",
+      "subtitle": "Kelola kupon diskon dan kode promo Anda",
+      "minPurchase": "Min. pembelian",
+      "copy": "Salin",
+      "copiedToClipboard": "Kode kupon '{code}' berhasil disalin!",
+      "validUntil": "Berlaku hingga",
+      "expiredOn": "Kedaluwarsa pada",
+      "searchPlaceholder": "Cari kupon berdasarkan nama...",
+      "filters": {
+        "available": "Tersedia",
+        "expired": "Kedaluwarsa"
+      },
+      "noCouponsTitle": "Kupon Tidak Ditemukan",
+      "noCouponsDescription": "Anda tidak memiliki Kupon saat ini. Periksa kembali nanti!",
+      "enterCouponCode": "Silakan masukkan kode kupon",
+      "enterCouponCodePlaceholder": "Masukkan kode kupon",
+      "addCoupon": "Tambah Kupon",
+      "searching": "Mencari...",
+      "couponNotFound": "Kupon tidak ditemukan. Periksa kode dan coba lagi.",
+      "couponFound": "Kupon Ditemukan!",
+      "discount": "Diskon",
+      "maxDiscount": "Max. Diskon",
+      "expired": "Kedaluwarsa",
+      "claimCoupon": "Klaim Kupon",
+      "claiming": "Mengklaim...",
+      "couponClaimed": "Kupon '{title}' berhasil diklaim!",
+      "couponClaimFailed": "Gagal mengklaim kupon. Silakan coba lagi."
+    },
+    "membership": {
+      "details": {
+        "goldTitle": "Gold Elite",
+        "goldSubtitle": "Akses Premium",
+        "goldPerks": [
+          "Diskon Eksklusif",
+          "Dukungan Prioritas",
+          "Hadiah Anggota"
+        ],
+        "silverTitle": "Silver Plus",
+        "silverSubtitle": "Keuntungan Spesial",
+        "silverPerks": ["Diskon Anggota", "Dukungan Cepat", "Poin Bonus"],
+        "platinumTitle": "Platinum VIP",
+        "platinumSubtitle": "Pengalaman Terbaik",
+        "platinumPerks": [
+          "Layanan VIP",
+          "Penawaran Eksklusif",
+          "Asisten Pribadi"
+        ],
+        "benefits": "Keuntungan Anggota:",
+        "accountInfo": "Informasi Akun",
+        "memberId": "ID Anggota",
+        "registrationDate": "Tanggal Pendaftaran",
+        "religion": "Agama",
+        "nik": "NIK",
+        "address": "Alamat",
+        "postalCode": "Kode Pos",
+        "phone": "Nomor Telepon",
+        "store": "No. Toko Anggota"
+      },
+      "memberCard": {
+        "title": "Kartu Anggota",
+        "description": "Kartu keanggotaan digital",
+        "cta": "Tunjukkan kartu anggota digital Anda untuk mendapatkan akses eksklusif",
+        "button": "Tampilkan Kartu",
+        "dialogTitle": "Kartu Anggota",
+        "dialogDescription": "Detail kartu anggota virtual Anda."
+      },
+      "reseller": {
+        "title": "Jadi Reseller",
+        "description": "Buka potensi penghasilan",
+        "cta": "Dapatkan komisi menarik dengan menjadi reseller resmi kami",
+        "button": "Jadi Reseller Sekarang"
+      },
+      "dashboard": {
+        "title": "Dasbor Anggota",
+        "welcome": "Selamat Datang di Ruang Eksklusif Anda",
+        "description": "Kelola keanggotaan Anda dan buka keuntungan premium",
+        "welcomeBack": "Selamat Datang Kembali, {name}!"
+      },
+      "status": {
+        "errorTitle": "Oops! Terjadi kesalahan",
+        "errorMessage": "Terjadi kesalahan saat memuat informasi keanggotaan.",
+        "tryAgain": "Coba Lagi",
+        "notFoundTitle": "Keanggotaan Tidak Ditemukan",
+        "notFoundMessage": "Kami tidak dapat menemukan informasi keanggotaan Anda. Silakan hubungi dukungan jika masalah ini berlanjut.",
+        "contactSupport": "Hubungi Dukungan"
+      }
+    },
+    "membershipRegister": {
+      "title": "Daftar sebagai Member Atria",
+      "description": "Bergabunglah dengan komunitas kami dan nikmati keuntungan eksklusif.",
+      "personalInfo": "Informasi Pribadi",
+      "storeLocation": "Lokasi Toko",
+      "marketplaceLocation": "Marketplace",
+      "selectStore": "Pilih toko",
+      "selectMarketplace": "Pilih Marketplace",
+      "fullName": "Nama Lengkap",
+      "fullNamePlaceholder": "John Doe",
+      "invoiceNo": "Nomor Invoice",
+      "invoiceNoPlaceholder": "TRX119920X...",
+      "email": "Email",
+      "emailPlaceholder": "john.doe@contoh.com",
+      "whatsappNumber": "Nomor WhatsApp",
+      "whatsappNumberPlaceholder": "081234567890",
+      "idCardNumber": "Nomor KTP (NIK)",
+      "idCardNumberPlaceholder": "3171234567890001",
+      "occupation": "Pekerjaan",
+      "occupationPlaceholder": "Insinyur Perangkat Lunak",
+      "gender": "Jenis Kelamin",
+      "selectGender": "Pilih jenis kelamin Anda",
+      "man": "Pria",
+      "woman": "Wanita",
+      "religion": "Agama",
+      "selectReligion": "Pilih agama Anda",
+      "birthInfo": "Informasi Kelahiran",
+      "birthPlace": "Tempat Lahir",
+      "birthPlacePlaceholder": "Jakarta",
+      "birthDate": "Tanggal Lahir",
+      "pickDate": "Pilih tanggal",
+      "addressInfo": "Informasi Alamat",
+      "fullAddress": "Alamat Lengkap",
+      "fullAddressPlaceholder": "Jl. Jend. Sudirman No. Kav. 52-53, RT.5/RW.3...",
+      "province": "Provinsi",
+      "selectProvince": "Pilih provinsi",
+      "village": "Kelurahan",
+      "selectVillage": "Pilih kelurahan",
+      "city": "Kota/Kabupaten",
+      "selectCity": "Pilih kota",
+      "district": "Kecamatan",
+      "selectDistrict": "Pilih kecamatan",
+      "postalCode": "Kode Pos",
+      "postalCodePlaceholder": "12190",
+      "submit": "Daftar Member",
+      "submitting": "Mengirim...",
+      "success": "Pendaftaran berhasil! Selamat datang di Atria.",
+      "error": "Terjadi kesalahan. Silakan coba lagi.",
+      "validation": {
+        "storeRequired": "Silakan pilih toko.",
+        "marketplaceRequired": "Silakan pilih marketplace.",
+        "fullNameRequired": "Nama lengkap wajib diisi.",
+        "fullNameMaxLength": "Nama lengkap harus kurang dari 100 karakter.",
+        "invoiceNoRequired": "Invoice Number wajib diisi.",
+        "invoiceNoMaxLength": "Invoice Number harus kurang dari 100 karakter.",
+        "emailRequired": "Email wajib diisi.",
+        "emailInvalid": "Alamat email tidak valid.",
+        "phoneRequired": "Nomor telepon wajib diisi.",
+        "phoneInvalid": "Silakan masukkan nomor telepon yang valid (10-14 digit).",
+        "nikRequired": "NIK harus 16 digit.",
+        "nikInvalid": "NIK hanya boleh berisi angka.",
+        "occupationRequired": "Pekerjaan wajib diisi.",
+        "occupationMaxLength": "Pekerjaan harus kurang dari 50 karakter.",
+        "genderRequired": "Silakan pilih jenis kelamin.",
+        "religionRequired": "Silakan pilih agama.",
+        "birthPlaceRequired": "Tempat lahir wajib diisi.",
+        "birthPlaceMaxLength": "Tempat lahir harus kurang dari 50 karakter.",
+        "birthDateRequired": "Tanggal lahir wajib diisi.",
+        "addressRequired": "Alamat wajib diisi.",
+        "addressMaxLength": "Alamat harus kurang dari 200 karakter.",
+        "provinceRequired": "Provinsi wajib diisi.",
+        "villageRequired": "Kelurahan wajib diisi",
+        "cityRequired": "Kota/Kabupaten wajib diisi.",
+        "districtRequired": "Kecamatan wajib diisi.",
+        "postalCodeRequired": "Kode pos harus 5 digit.",
+        "postalCodeInvalid": "Kode pos tidak valid."
+      }
+    },
+    "membershipRegisterPayment": {
+      "title": "Terima Kasih Telah Mendaftar!",
+      "description": "Pendaftaran Anda selesai. Silakan lanjutkan ke pembayaran untuk mengaktifkan membership Anda.",
+      "payButton": "Bayar Biaya Membership",
+      "error": "Terjadi kesalahan. Silakan coba lagi.",
+      "redirecting": "Mengarahkan ke halaman pembayaran...",
+      "pending": "Anda sudah memiliki pembayaran yang tertunda, harap selesaikan pembayaran",
+      "securePayment": "Proses pembayaran aman",
+      "protected": "Dilindungi oleh enkripsi standar industri",
+      "instantActivation": "Aktivasi membership instan",
+      "processing": "Memproses...",
+      "redirectingNotice": "Anda akan dialihkan ke prosesor pembayaran aman kami",
+      "paymentProcessingTitle": "Memproses Pembayaran",
+      "paymentProcessingDescription": "Silakan tunggu sampai pembayaran Anda diproses. Ini mungkin membutuhkan beberapa menit.",
+      "countdownNotice": "Anda akan dialihkan dalam",
+      "invoiceId": "ID Invoice",
+      "paymentCompletedTitle": "Pembayaran Berhasil",
+      "paymentCompletedDescription": "Pembayaran Anda telah berhasil diproses. Anda sekarang dapat menikmati keuntungan membership Anda.",
+      "goToDashboardButton": "Ke Dasbor",
+      "welcomeAboard": "Selamat Datang!",
+      "seconds": " detik...",
+      "redirectingIn": "Anda akan dialihkan dalam",
+      "earnPoints": "Dapatkan poin dengan setiap pembelian, dapat ditukar dengan reward eksklusif",
+      "exclusivePromos": "Akses promosi eksklusif dan diskon hanya untuk member",
+      "resellerOpportunity": "Dapatkan peluang menjadi reseller dan tumbuhkan bisnis Anda",
+      "pendingPaymentTitle": "Menunggu Pembayaran",
+      "pendingPaymentDescription": "Silakan selesaikan pembayaran Anda untuk mengaktifkan membership Anda.",
+      "payNowButton": "Bayar Sekarang"
+    },
+
+    "otherPages": {
+      "showroom": {
+        "title": "Showroom",
+        "subtitle": "Kunjungi showroom kami untuk melihat produk kami secara langsung"
+      },
+      "termsAndConditions": {
+        "title": "Syarat & Ketentuan",
+        "useRightAndObligation": "Hak dan Kewajiban Pengguna",
+        "useRightAndObligationList1": "Pengguna tidak diperbolehkan untuk menyalin, mengunduh, dan menggunakan isi yang mencakup informasi, tulisan, gambar, rekaman video, direktori, dokumen, database atau iklan yang terdapat pada situs e-commerce Atria.com dan/atau yang diperoleh melalui situs Atria.com dengan tujuan apapun termasuk menggunakan konten situs untuk keperluan komersial di luar kegiatan transaksi dengan Atria.com.",
+        "useRightAndObligationList2": "Pengguna tidak diperkenankan untuk memberikan informasi akun di situs Atria.com kepada pihak lain, menyebarkan spam dan virus atau seluruh teknologi sejenis lainnya yang dapat merusak dan/atau merugikan situs Atria.com dan afiliasinya atau pengguna lainnya.",
+        "useRightAndObligationList3": "Kami berhak untuk membatasi atau tidak memberikan akses, atau memberikan akses yang berbeda untuk membuka situs Atria.com dan fitur di dalamnya kepada pengguna, atau mengganti salah satu fitur atau memasukkan fitur baru tanpa pemberitahuan sebelumnya.",
+        "useRightAndObligationList4": "Dengan terus mengakses atau terus menggunakan situs Atria.com, pengguna dianggap telah membaca, memahami, dan menyetujui ketentuan situs Atria.com tentang Kebijakan Privasi.",
+        "useRightAndObligationList5": "Pengguna mengetahui dan menyetujui bahwa harga yang tercantum pada situs Atria.com dapat mengalami perubahan sewaktu-waktu tanpa pemberitahuan.",
+        "useRightAndObligationList6": "Setiap Pengguna bertanggung jawab atas seluruh hal yang dilakukan di situs Atria.com, termasuk pelanggaran terhadap ketentuan-ketentuan yang telah dirincikan.",
+        "useRightAndObligationList7": "Pengguna berhak mendapatkan barang/produk yang telah dibayar penuh sesuai ketentuan Atria.com.",
+        "registeredUser": "Pengguna Terdaftar",
+        "registeredUserDescription": "Layanan situs e-commerce Atria terbuka untuk umum, tetapi ada komponen, konten, bagian dan fitur tertentu hanya tersedia bagi individu yang mendaftar secara resmi dan sah di website dan membuat Akun Pengguna.",
+        "registeredUserList1": "Pengguna Terdaftar wajib memberikan informasi identitas diri secara benar, akurat, terbaru, dan lengkap berdasarkan formulir pendaftaran yang tersedia pada situs.",
+        "registeredUserList2": "Dengan membuat akun di situs Atria.com, Pengguna Terdaftar bertanggung jawab untuk menjaga kerahasiaan dan keamanan atas nama akun dan password.",
+        "registeredUserList3": "Kami berhak sepenuhnya untuk membatasi, memblokir, dan mengakhiri layanan untuk suatu akun jika terjadi pelanggaran terhadap ketentuan ini.",
+        "registeredUserList4": "Pengguna Terdaftar wajib segera memberitahu Atria.com jika ada penggunaan yang tidak sah dengan pengatasnamaan nama akun Pengguna Terdaftar.",
+        "shippingTerms": "Ketentuan Pengiriman",
+        "shippingTermsList1": "Kami hanya mengirimkan barang yang telah dipesan setelah mendapatkan pembayaran sesuai dengan nilai barang yang dipesan pengguna.",
+        "shippingTermsList2": "Perusahaan logistik akan bertanggung jawab terhadap segala bentuk keluhan atas pengiriman. Tetapi, kami akan tetap berupaya memfasilitasi Pengguna dan perusahaan logistik yang bekerja sama dengan Kami.",
+        "shippingTermsList3": "Kami akan melakukan segala upaya yang wajar untuk memberikan Produk kepada Anda dalam jangka waktu pengiriman yang tertera pada halaman pesanan.",
+        "paymentTerms": "Ketentuan Pembayaran",
+        "paymentTermsList1": "Anda bisa membayar pesanan menggunakan salah satu metode pembayaran yang sudah kami tentukan.",
+        "paymentTermsList2": "Jika satu dan lain hal atau karena alasan tertentu kami harus melakukan pengembalian dana/refund, maka kami akan segera menghubungi Anda.",
+        "paymentTermsList3": "Terkait dengan pengembalian dana pembayaran, kami tidak memberikan jaminan apapun dalam akurasi waktu masuknya pengembalian dana ke rekening Anda.",
+        "copyright": "Hak Cipta",
+        "copyrightDescription": "Kami dan/atau pemberi lisensi atau penyedia layanan kami adalah pemilik dan pemegang hak cipta untuk seluruh dan/atau sebagian konten website ini. Siapa pun dilarang untuk mereproduksi, mengubah, mempublikasikan kembali, mentransfer atau mengirimkan dengan cara apapun tanpa izin tertulis sebelumnya dari kami.",
+        "linksToThirdPartyWebsites": "Tautan ke Situs Pihak Ketiga",
+        "linksToThirdPartyWebsitesDescription": "Untuk kenyamanan dan referensi Anda, kami mungkin menyediakan tautan ke website pihak ketiga yang tidak berada di bawah kendali Atria. Kami tidak bertanggung jawab atas informasi, konten, produk atau materi lain yang disediakan oleh situs pihak ketiga tersebut.",
+        "termination": "Pengakhiran",
+        "terminationDescription": "Kami berhak, tanpa pemberitahuan dan atas kebijakan kami sendiri setiap saat, untuk mengakhiri, mengubah, menangguhkan atau menghentikan setiap bagian dari situs atau konten situs. Jika terjadi pelanggaran, kami dapat mengambil langkah hukum sesuai dengan ketentuan yang berlaku."
+      },
+      "generalTerms": {
+        "title": "Ketentuan Umum",
+        "description1": "Selamat datang di situs e-commerce www.atria.com, layanan jasa e-commerce yang dijalankan oleh Atria, dengan menyediakan layanan bagi pengguna dengan akses untuk menemukan dan membeli berbagai produk dari Atria Furniture & Mattress melalui situs atria.com, mobile web, aplikasi mobile, dan aplikasi terkait lainnya. Website ini kami hadirkan untuk Anda sesuai dengan syarat dan ketentuan ini, yang berlaku efektif sampai diakhiri sendiri oleh Atria berdasarkan pertimbangan tertentu.",
+        "description2": "Pastikan bahwa Anda sudah membaca syarat dan ketentuan ini dengan hati-hati dan teliti sebelum mengakses dan menggunakan aplikasi dan/atau menerima konten yang terdapat di dalamnya, karena penggunaan situs ini tunduk pada syarat dan ketentuan ini, seluruh ketentuan hukum yang berlaku, dan ketentuan terkait lainnya yang ditetapkan oleh atria.com. Dengan menggunakan aplikasi dan/atau melanjutkan akses terhadap situs atria.com, Anda menyetujui persyaratan dan ketentuan ini, dan setuju untuk terikat dalam suatu kontrak dengan kami dan oleh karenanya Anda menyatakan persetujuan untuk dapat menerima layanan dan akses ke seluruh konten yang terdapat dalam aplikasi ini. Jika Anda tidak menerima dan menyetujui syarat dan ketentuan ini, Anda tidak diperkenankan untuk mengakses lebih lanjut situs atria.com dan dipersilakan untuk meninggalkan situs atria.com.",
+        "description3": "Kami berhak untuk mengubah, memodifikasi, menambah, atau menghapus bagian dari syarat dan ketentuan ini setiap waktu tanpa pemberitahuan lebih lanjut, dengan mencantumkan syarat dan ketentuan yang telah diubah atau diperbarui di dalam situs, dan persyaratan dan ketentuan yang telah diubah dan diperbarui akan segera berlaku setelah persyaratan dan ketentuan yang telah diubah dan diperbarui dicantumkan oleh atria.com. Dengan terus menggunakan situs ini setelah adanya perubahan tersebut merupakan tanda persetujuan Anda terhadap revisi syarat dan ketentuan ini, serta ketentuan lainnya yang diberlakukan oleh atria.com.",
+        "description4": "Jika Anda tidak mematuhi Syarat dan Ketentuan ini dan/atau Ketentuan lainnya yang diberlakukan setiap waktu oleh Atria, kami berhak untuk segera membatalkan atau menghentikan akses Anda ke website (atau bagian daripadanya) dan/atau akun pengguna Anda, apabila ada. Selanjutnya, Anda setuju bahwa Atria tidak bertanggung jawab kepada Anda atau pihak ketiga atas pemutusan atau pembatalan akses Anda ke, atau penggunaan atas, layanan di situs atria.com."
+      },
+      "privacyPolicy": {
+        "title": "Kebijakan Privasi",
+        "generalPolicy": "Kebijakan Umum",
+        "generalPolicyDescription1": "Kami yang mengelola situs atau aplikasi mobile situs e-commerce ini www.atria.com berkomitmen dan memastikan untuk menjaga dan melindungi privasi Anda dengan baik. Melalui kebijakan privasi ini kami menetapkan cara melindungi dan menggunakan informasi yang Anda berikan kepada kami ketika Anda menggunakan layanan situs ini.",
+        "generalPolicyDescription2": "Informasi Anda hanya akan kami gunakan sesuai dengan kebijakan privasi ini. Kebijakan Privasi ini bisa kami ubah sewaktu-waktu dengan melakukan pengurangan ataupun penambahan ketentuan, dan akan kami umumkan melalui www.atria.com atau melalui media lainnya.",
+        "generalPolicyDescription3": "Dengan tetap mengakses dan menggunakan layanan pada situs www.atria.com, Anda dianggap telah menyetujui ketentuan dan perubahan-perubahan ketentuan pada kebijakan privasi ini.",
+        "registration": "Registrasi dan Informasi Pribadi",
+        "registrationDescription1": "Siapa pun bisa mengakses, melihat, dan melakukan transaksi di situs www.atria.com, namun beberapa fitur dan fasilitas dari website ini hanya dapat digunakan oleh anggota (member) yang telah melakukan pendaftaran (registrasi).",
+        "registrationDescription2": "Untuk mendaftar, Anda harus memberikan beberapa informasi pribadi yang relevan dengan transaksi antara kami dengan Anda, seperti:",
+        "registrationDescription3": "Selain itu, untuk pelanggan perusahaan (korporat) atau pelanggan B2B, data tambahan seperti NPWP, SIUP, TDP, KTP, dan alamat perusahaan juga diperlukan. Anda harus memberikan informasi yang benar dan akurat, serta segera melaporkan perubahan data jika diperlukan.",
+        "fullName": "Nama Lengkap",
+        "emailAddress": "Alamat Surat Elektronik (e-mail)",
+        "shippingAddress": "Alamat Pengiriman",
+        "phoneNumber": "Nomor Telepon",
+        "mobileNumber": "Nomor Ponsel",
+        "dateOfBirth": "Tanggal Lahir",
+        "gender": "Jenis Kelamin",
+        "useAndDisclosure": "Penggunaan dan Pengungkapan Informasi",
+        "useAndDisclosureList1": "Kepentingan pemesanan produk, konfirmasi pesanan, pengiriman pesanan, dan transaksi pembayaran.",
+        "useAndDisclosureList2": "Kepentingan riset pasar atau pengembangan situs www.atria.com untuk memperbaiki kualitas layanan dan menyesuaikan situs dengan minat Anda.",
+        "useAndDisclosureList3": "Memberikan informasi promosi atau informasi lain yang kami anggap Anda butuhkan. Anda dapat berhenti menerima informasi pemasaran sewaktu-waktu dengan fungsi unsubscribe.",
+        "useAndDisclosureList4": "Mengumpulkan data transaksi dan memverifikasi informasi dengan pihak ketiga untuk memastikan keakuratan data.",
+        "useAndDisclosureList5": "Mengungkapkan informasi pribadi dalam keadaan tertentu untuk tujuan hukum atau penegakan hukum.",
+        "personalInformationSecurity": "Keamanan Informasi Pribadi",
+        "personalInformationSecurityDescription": "Kami berkomitmen untuk memastikan bahwa informasi Anda yang diberikan kepada kami dalam kondisi aman melalui tindakan pengamanan fisik, elektronik, dan prosedur manajerial. Kami juga menganjurkan Anda untuk menggunakan password yang kuat dan menjaga kerahasiaan akun Anda.",
+        "dataCollection": "Pengumpulan Data",
+        "dataCollectionDescription1": "Untuk memberikan pengalaman berbelanja yang lebih baik, kami menggunakan cookies, web beacons, dan teknologi serupa lainnya ketika Anda menggunakan layanan atau mengakses www.atria.com.",
+        "dataCollectionDescription2": "Data yang dikumpulkan meliputi alamat IP, tipe browser, sistem operasi, dan statistik lainnya untuk analisa dan evaluasi.",
+        "linksToOtherWebsites": "Koneksi Ke Website Lain",
+        "linksToOtherWebsitesDescription": "Untuk kenyamanan Anda, kami mungkin menyediakan tautan ke situs-situs lain yang tidak berada di bawah kendali kami. Kami tidak bertanggung jawab atas perlindungan privasi dan isi dari situs-situs tersebut.",
+        "governingLaw": "Hukum yang Berlaku",
+        "governingLawDescription": "Kebijakan Privasi ini tunduk pada hukum yang berlaku di wilayah Negara Kesatuan Republik Indonesia."
+      },
+      "shippingPolicy": {
+        "title": "Kebijakan Pengiriman",
+        "shippingMethod": "Metode Pengiriman",
+        "shippingDescription": "Atria menyediakan layanan pengiriman barang ke seluruh Indonesia dengan bekerja sama dan menggunakan jasa logistik partner seperti JNE, RPX, ID Express, Sicepat, AnterAja, GoSend, Grab Express, dan Mitra10 Logistic/Internal Kurir.",
+        "shippingCost": "Biaya Pengiriman",
+        "shippingCostDescription": "Biaya pengiriman ditentukan berdasarkan berat produk (berat kilogram atau kubikasi) dan lokasi pengiriman. Secara otomatis, sistem kami akan menghitung biaya pengiriman dan estimasi tanggal produk diterima sesuai dengan jasa logistik yang Anda pilih di laman proses pengiriman dan pembayaran.",
+        "woodenPacking": "Packing Kayu",
+        "woodenPackingDescription": "Untuk orderan yang menggunakan packing kayu, Anda dapat memilih dari beberapa opsi 3PL, yaitu ID Express, JNE, Sicepat, Anteraja, dan RPX.",
+        "orderStatus": "Status Pesanan",
+        "orderStatusDescription": "Anda bisa mengetahui status pesanan Anda melalui kolom Pesanan Saya. Jika status pesanan berubah menjadi 'Pesanan Dalam Pengiriman' maka pesanan Anda sudah dalam proses pengiriman.",
+        "receiveGoods": "Terima Barang",
+        "receiveGoodsDescription": "Jika barang tiba saat sedang tidak ada orang di tempat, pihak jasa logistik akan melakukan proses pengiriman ulang. Jika proses pengiriman gagal selama 3 kali, Anda akan dihubungi oleh pihak jasa logistik."
+      },
+      "daftarMemberQr": {
+          "title": "Daftar Member QR",
+          "description": "Silahkan isi data diri dengan benar dan lengkap.",
+          "indonesia": "Bahasa Indonesia",
+          "english": "English",
+          "backToHome": "Kembali ke Home"
+        },
+      "comproViewer": {
+          "title": "Company Profile",
+          "description": "Silakan lihat company profile kami.",
+          "indonesia": "Bahasa Indonesia",
+          "english": "English",
+          "backToHome": "Kembali ke Home"
+        },
+      "contactForm": {
+        "title": "Hubungi Kami",
+        "description": "Kami senang mendengar dari Anda. Hubungi kami untuk pertanyaan atau kekhawatiran apa pun.",
+        "name": "Nama",
+        "email": "Email",
+        "phoneNumber": "Nomor Telepon",
+        "message": "Pesan",
+        "send": "Kirim",
+        "workingHours": "Jam Kerja: Senin - Jumat, 09:00 - 18:00"
+      },
+      "promotion": {
+        "title": "Promosi",
+        "subtitle": "Temukan penawaran terbaru dan materi promosi kami"
+      }
+    }
+  }
+}

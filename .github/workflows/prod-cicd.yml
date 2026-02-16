@@ -1,0 +1,65 @@
+name: Build and Deploy Next.js via Docker to Server
+
+on:
+  push:
+    branches:
+      - upgrade-prod
+
+jobs:
+  build-and-push-to-ecr:
+    name: Build & Push Docker Image
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Configure AWS Credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ secrets.AWS_ROLE_TO_ASSUME }}
+          aws-region: ${{ secrets.AWS_REGION }}
+
+      - name: Login to Amazon ECR
+        id: login-ecr
+        uses: aws-actions/amazon-ecr-login@v2
+
+      - name: Build, Tag, and Push Image
+        run: |
+          docker build \
+            --file Dockerfile.production \
+            --build-arg NEXT_PUBLIC_ATRIA_BACKEND_URL=${{ secrets.NEXT_PUBLIC_ATRIA_BACKEND_URL }} \
+            -t ${{ steps.login-ecr.outputs.registry }}/${{ secrets.ECR_REPOSITORY }}:${{ github.sha }} .
+
+          docker tag ${{ steps.login-ecr.outputs.registry }}/${{ secrets.ECR_REPOSITORY }}:${{ github.sha }} ${{ steps.login-ecr.outputs.registry }}/${{ secrets.ECR_REPOSITORY }}:latest
+          docker push ${{ steps.login-ecr.outputs.registry }}/${{ secrets.ECR_REPOSITORY }} --all-tags
+
+  deploy-to-ec2:
+    name: Deploy to EC2
+    needs: build-and-push-to-ecr
+    runs-on: atria-web-fe-prod-runner
+
+    steps:
+      - name: Login to Amazon ECR
+        run: aws ecr get-login-password --region ${{ secrets.AWS_REGION }} | docker login --username AWS --password-stdin ${{ secrets.AWS_ACCOUNT_ID }}.dkr.ecr.${{ secrets.AWS_REGION }}.amazonaws.com
+
+      - name: Fetch Secrets from AWS Secrets Manager
+        run: aws secretsmanager get-secret-value --secret-id ${{ secrets.SECRET_ARN }} --query SecretString --output text > .env
+
+      - name: Deploy Docker Container
+        run: |
+          # Stop and remove the existing container
+          docker stop atria-web-fe-prod || true
+          docker rm atria-web-fe-prod || true
+
+          # Pull the latest image from ECR
+          docker pull ${{ secrets.AWS_ACCOUNT_ID }}.dkr.ecr.${{ secrets.AWS_REGION }}.amazonaws.com/${{ secrets.ECR_REPOSITORY }}:latest
+
+          # Run the new container with environment variables from the .env file
+          docker run -d --name atria-web-fe-prod -p 3020:3020 --env-file .env ${{ secrets.AWS_ACCOUNT_ID }}.dkr.ecr.${{ secrets.AWS_REGION }}.amazonaws.com/${{ secrets.ECR_REPOSITORY }}:latest
+
+      - name: Clean up old images
+        run: docker image prune -f

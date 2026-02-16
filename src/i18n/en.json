@@ -1,0 +1,1464 @@
+{
+  "Website": {
+    "title": "Atria E-Commerce | Buy Premium Furniture Online"
+  },
+  "Navbar": {
+    "storePicker": {
+      "storeLabel": "Shop at",
+      "selectStore": "Select Store Location",
+      "geolocationUnsupported": "Geolocation is not supported by this browser",
+      "locationError": "Failed to get location",
+      "locationDenied": "Location access denied. Please enable location permissions.",
+      "locationUnavailable": "Location information is unavailable.",
+      "locationTimeout": "Location request timed out.",
+      "searchingLocation": "Searching for your location...",
+      "locationPermissionNote": "Ensure location permissions are enabled",
+      "nearestStoreSuccess": "Nearest store found successfully!",
+      "shoppingAt": "You are now shopping at {storeName}",
+      "nearestStoreError": "Failed to find the nearest store",
+      "manualStoreSelection": "Please select a store manually or try again.",
+      "searchPlaceholder": "Search Store Location...",
+      "storeNotFound": "Store not found.",
+      "clearStore": "Clear Store",
+      "selectNearest": "Select Nearest Location",
+      "findStore": "Find a store from your location",
+      "loadingStores": "Loading Stores...",
+      "searching": "Searching..."
+    },
+    "productSearch": {
+      "searchErrorTitle": "An Error Occurred",
+      "searchErrorDescription": "Failed to load results. Please try again.",
+      "noProductsFoundTitle": "Product Not Found",
+      "noProductsFoundDescription": "We couldn't find any results for \"{query}\".",
+      "startSearchTitle": "Start Searching for Products",
+      "startSearchDescription": "Type the product name or category you want.",
+      "selectStoreWarning": "Select a store to see accurate prices and stock at your location.",
+      "viewAllInCategory": "View All ({totalItems}) in This Category",
+      "searchProductsPlaceholder": "Search for any products..."
+    },
+    "categoryTabs": {
+      "title": "See Categories",
+      "contents": {
+        "all": "All Categories",
+        "home": "Home",
+        "bedroom": "Bedroom",
+        "kids": "Kids Room",
+        "dining": "Dining Room",
+        "kitchen": "Kitchen",
+        "living": "Living Room",
+        "office": "Office",
+        "accessories": "Accessories",
+        "mattress": "Mattress",
+        "commercial": "Public Spaces",
+        "electronic": "Electronic & Gadget"
+      }
+    },
+    "cart": {
+      "title": "Cart",
+      "emptyCart": "Your cart is empty",
+      "continueShopping": "Continue Shopping"
+    }
+  },
+  "Common": {
+    "goBack": "Go Back",
+    "cancel": "Cancel",
+    "noRating": "No rating",
+    "category": "Category",
+    "endsIn": "Ends in",
+    "viewAll": "View All"
+  },
+  "Footer": {
+    "brandDescription": "High-quality furniture with modern design for your dream home.",
+    "followUs": "Follow Us",
+    "facebookLabel": "Facebook",
+    "tiktokLabel": "TikTok",
+    "instagramLabel": "Instagram",
+    "headOfficeLabel": "Head Office:",
+    "officeAddress": "Jl. Lkr Luar Barat No.108, RT.3/RW.2, Kembangan Selatan, Jakarta Barat 11610",
+    "phoneNumber": "0817 5556 99",
+    "website": "atria.co.id",
+    "supportSectionTitle": "Support & Services",
+    "companyProfile": "Company Profile",
+    "contactUs": "Contact Us",
+    "deliveryPolicy": "Delivery Policy",
+    "shoppingSectionTitle": "Shopping at Atria",
+    "atriaStore": "Atria Store",
+    "companySectionTitle": "Company Information",
+    "generalTerms": "General Terms",
+    "termsAndConditions": "Terms & Conditions",
+    "privacyPolicy": "Privacy Policy",
+    "paymentMethodsTitle": "Payment Methods:",
+    "installmentPlan": "0% Installment up to 24 Months",
+    "freeInstallment": "FREE 3x Installment*",
+    "termsNote": "*Terms and conditions apply. Contact customer service for more information.",
+    "copyrightNotice": "© 2024-{year} Atria. All rights reserved.",
+    "tagline": "Made with ❤️ for better living",
+    "reseller": "Join Atria Reseller"
+  },
+  "Pages": {
+    "notifications": {
+      "title": "Notifications",
+      "errorTitle": "Failed to Load Notifications",
+      "errorDescription": "We couldn't retrieve your notifications at this time. Please try again.",
+      "retryButton": "Retry",
+      "emptyTitle": "No Notifications Yet",
+      "emptyDescription": "You're all caught up! We'll let you know when there's something new.",
+      "startShopping": "Start Shopping",
+      "markAllAsRead": "Mark all as read",
+      "markingAsRead": "Marking as read..."
+    },
+    "promoDetail": {
+      "title": "Promo Detail",
+      "promoNotAvailableInStore": "Promo products is not available",
+      "backToHome": "Back to Home",
+      "showing": "Showing",
+      "products": "products",
+      "sortBy": "Sort by",
+      "sortOptions": {
+        "featured": "Featured"
+      },
+      "flashSaleActive": "Ongoing",
+      "flashSaleUpcoming": "Upcoming",
+      "flashSaleEnded": "Ended",
+      "endsIn": "Ends in",
+      "startsIn": "Starts in",
+      "promoHasEnded": "This promotion has ended",
+      "checkOtherPromos": "Please check out our other available promotions."
+    },
+    "login": {
+      "title": "Login or Register",
+      "googleLabel": "Continue with Google",
+      "or": "or",
+      "fullName": "Full Name",
+      "fullNamePlaceholder": "Enter Full Name",
+      "emailOrPhone": "Email or Phone Number",
+      "chooseStore": "Pick Store",
+      "login": "Login",
+      "continue": "Continue",
+      "alreadyHaveAccount": "Have an account? Login",
+      "notHaveAccount": "Don't have an account? Register",
+      "verifyAccount": "Account Verification",
+      "enterOtp": "Enter 6 digits code that was sent to",
+      "chooseStoreFirst": "Pick a store first",
+      "userAlreadyExist": "Email or Phone Number have been registered. Please Login.",
+      "userNotExist": "User not found. Please register first.",
+      "mustFillEmailPhone": "Email and Phone Number is required.",
+      "correctEmailPhone": "Please enter a valid email or phone number",
+      "mustFillFullname": "Full Name is required at register"
+    },
+    "home": {
+      "flashSale": {
+        "desc": "Limited time offer, just for you!"
+      },
+      "features": {
+        "installments": {
+          "title": "Privelege",
+          "description": "No Credit Card Needed"
+        },
+        "freeShopping": {
+          "title": "Payment (Installment Bank & Financing)",
+          "description": "Shop with rewards/pin"
+        },
+        "bankPromo": {
+          "title": "Insurance & Warranty",
+          "description": "Discounts, Cashback, Tiering"
+        },
+        "applyWinPrize": {
+          "title": "Membership",
+          "description": "Savings, Credit Card, Membership"
+        }
+      },
+      "promoTabs": {
+        "specialPromo": "Special Promo",
+        "newest": "Newest Products",
+        "bundlingSale": "Cashback Products"
+      },
+      "sections": {
+        "categories": {
+          "title": "Shop By Category"
+        },
+        "features": {
+          "title": "Special Offers from Atria",
+          "buttonText": "View Detail"
+        }
+      },
+      "recommendedProducts": {
+        "title": "Products for You",
+        "loadMore": "Load More"
+      }
+    },
+
+    "products": {
+      "search": {
+        "noResults": "No results found",
+        "noResultsDescription": "We couldn't find any results for your search. Please try again with different keywords.",
+        "backToHome": "Back to Home"
+      },
+      "filterSidebar": {
+        "title": "Filters",
+        "clear": "Clear",
+        "productName": "Search Product",
+        "priceRange": "Price Range",
+        "availability": "Availability"
+      }
+    },
+    "productDetail": {
+      "breadcrumb": {
+        "home": "Home"
+      },
+      "status": {
+        "inStock": "In Stock",
+        "outOfStock": "Out of Stock"
+      },
+      "pricing": {
+        "save": "Save {percentage}%"
+      },
+      "quantity": {
+        "available": "{quantity} products available",
+        "notAvailable": "Not available",
+        "decrease": "Decrease quantity",
+        "increase": "Increase quantity"
+      },
+      "actions": {
+        "addToCart": "Add to Cart",
+        "adding": "Adding...",
+        "outOfStock": "Out of Stock",
+        "notAvailable": "Not Available",
+        "addToWishlist": "Wishlist",
+        "removeFromWishlist": "Wishlist",
+        "addingToWishlist": "Adding...",
+        "removingFromWishlist": "Removing...",
+        "shareProduct": "Share",
+        "shareCatalog": "Share Catalog",
+        "delete": "Delete Catalog",
+        "disburseCommission": "Disburse Commission"
+      },
+      "info": {
+        "sku": "SKU",
+        "store": "Store",
+        "categories": "Categories"
+      },
+      "installments": {
+        "regularTitlePrefix": "Credit card with",
+        "regularType": "Easy Installments",
+        "regularTitleMiddle": "up to",
+        "regularTitleSuffix": "months starting from",
+        "regularTitleEnd": "/ month",
+        "zeroTitlePrefix": "Credit card with",
+        "zeroType": "0% Installments",
+        "zeroTitleMiddle": "starting from",
+        "zeroTitleEnd": "/ month",
+        "fullPaymentTitlePrefix": "Full Payment for all credit cards with",
+        "fullPaymentTitleMiddle": "and",
+        "fullPaymentTitleSuffix": "logos",
+        "fullPaymentDescription": "Full payment without installments for all credit card types:",
+        "withoutCreditCardInstallment": "No Credit Card Installment",
+        "fullPaymentNote": "* Terms and conditions apply.",
+        "notAvailable": "Not available",
+        "selectedOption": "Selected Payment Option",
+        "noImage": "No Image"
+      },
+      "messages": {
+        "productNotFound": "The product you are looking for is not available in this store. Try contacting admin if there is an error",
+        "sessionInvalid": "Invalid session. Please reload the page.",
+        "addedToCart": "\"{productName}\" added to cart!",
+        "quantityExceeded": "Product quantity exceeds stock.",
+        "addToCartFailed": "Failed to add product. Check your connection.",
+        "invalidServerResponse": "Failed to add product. Invalid server response."
+      },
+      "detailsTabs": {
+        "description": "Description",
+        "specifications": "Product Info",
+        "reviews": "Reviews",
+        "noDescription": "No description available",
+        "noProductInfo": "No product info available",
+        "noReviews": "No reviews available"
+      },
+      "description": {
+        "readMore": "Read More",
+        "readLess": "Read Less"
+      },
+      "relatedProducts": {
+        "title": "You Might Also Like",
+        "noProductsTitle": "No Related Products",
+        "noProductsDescription": "We couldn't find any related products at the moment."
+      },
+      "share": {
+        "title": "Share Product",
+        "description": "Anyone with this link will be able to view this product.",
+        "copy": "Copy",
+        "copied": "Link copied to clipboard!",
+        "copyFailed": "Failed to copy link. Please try again.",
+        "orVia": "Or share via",
+        "facebook": "Facebook",
+        "telegram": "Telegram",
+        "whatsapp": "WhatsApp"
+      }
+    },
+    "checkout": {
+      "title": "Checkout",
+      "subtitle": "Complete your shipping and payment information",
+      "loading": "Loading checkout...",
+      "emptyCart": "Your cart is empty",
+      "redirectingToCart": "Redirecting to cart...",
+
+      "addressSection": {
+        "title": "Delivery Address",
+        "selectAddress": "Select delivery address",
+        "addNewAddress": "Add New Address",
+        "editAddress": "Edit Address",
+        "deleteAddress": "Delete Address",
+        "setAsDefault": "Set as default",
+        "defaultBadge": "Default",
+        "recipientName": "Recipient Name",
+        "phoneNumber": "Phone Number",
+        "fullAddress": "Full Address",
+        "city": "City",
+        "province": "Province",
+        "postalCode": "Postal Code"
+      },
+
+      "addAddressDialog": {
+        "title": "Add New Address",
+        "stepBasicInfo": "Basic Info",
+        "stepBasicInfoDesc": "Recipient name and contact",
+        "stepAddress": "Address",
+        "stepAddressDesc": "Shipping address details",
+        "stepLocation": "Location",
+        "stepLocationDesc": "Confirm on map",
+
+        "labels": {
+          "home": "Home",
+          "office": "Office",
+          "dormitory": "Dormitory",
+          "other": "Other"
+        },
+
+        "form": {
+          "addressLabel": "Address Label",
+          "addressLabelRequired": "Address Label *",
+          "recipientName": "Recipient Name",
+          "recipientNameRequired": "Recipient Name *",
+          "recipientNamePlaceholder": "Enter recipient name",
+          "phoneNumber": "Phone Number",
+          "phoneNumberRequired": "Phone Number *",
+          "phoneNumberPlaceholder": "e.g., 08123456789",
+          "streetAddress": "Street Address",
+          "streetAddressRequired": "Street Address *",
+          "streetAddressPlaceholder": "e.g., Jl. Sudirman No. 123",
+          "detailAddress": "Address Details",
+          "detailAddressPlaceholder": "RT/RW, Block, Floor, etc.",
+          "city": "City/Regency",
+          "cityRequired": "City/Regency *",
+          "cityPlaceholder": "e.g., Central Jakarta",
+          "province": "Province",
+          "provinceRequired": "Province *",
+          "provincePlaceholder": "e.g., DKI Jakarta",
+          "postalCode": "Postal Code",
+          "postalCodeRequired": "Postal Code *",
+          "postalCodePlaceholder": "e.g., 10220",
+          "setAsDefault": "Set as default address"
+        },
+
+        "mapSearch": {
+          "title": "Search Location on Map",
+          "placeholder": "Search address or place...",
+          "searching": "Searching...",
+          "locationSelected": "Location Selected",
+          "selectFromResults": "Select location from search results",
+          "searchPrompt": "Search address above to select location"
+        },
+
+        "buttons": {
+          "back": "Back",
+          "next": "Next",
+          "saveAddress": "Save Address"
+        }
+      },
+
+      "deliverySection": {
+        "title": "Delivery Options",
+        "standard": {
+          "title": "Standard Delivery",
+          "duration": "3-5 business days"
+        },
+        "express": {
+          "title": "Express Delivery",
+          "duration": "1-2 business days"
+        }
+      },
+
+      "paymentSection": {
+        "title": "Payment Methods",
+        "popular": "Popular",
+        "ewallet": "E-Wallet",
+        "bank": "Bank Transfer",
+        "retail": "Retail",
+        "adminFee": "Admin fee: {fee}"
+      },
+
+      "paymentTypeSection": {
+        "title": "Payment Type",
+        "fullPayment": {
+          "title": "Full Payment",
+          "description": "Pay directly without additional fees",
+          "recommended": "Recommended"
+        },
+        "installment": {
+          "title": "Installments",
+          "description": "Pay in several months with fixed installments",
+          "zeroInterest": "Starting from 0% interest"
+        },
+        "selectInstallmentPlan": "Select Installment Plan",
+        "zeroInterestPlans": "0% Interest Installments",
+        "regularPlans": "Regular Installments",
+
+        "installmentCard": {
+          "perMonth": "Per month:",
+          "interest": "Interest:",
+          "additionalCost": "Additional cost:",
+          "zeroInterestBadge": "0%",
+          "popularBadge": "Popular"
+        }
+      },
+
+      "notesSection": {
+        "title": "Order Notes",
+        "placeholder": "Add special notes for your order...",
+        "characterCount": "{current}/{max} characters"
+      },
+
+      "orderSummary": {
+        "title": "Order Summary",
+        "items": "items",
+        "subtotal": "Subtotal ({count} item)",
+        "voucherDiscount": "Voucher Discount",
+        "pointsDiscount": "Points Discount",
+        "shippingFee": "Shipping Fee",
+        "insuranceFee": "Shipping Insurance",
+        "serviceFee": "Service Fee",
+        "paymentFee": "Payment Fee",
+        "vat": "VAT (11%)",
+        "total": "Total",
+
+        "points": {
+          "usePoints": "Use Points ({points})",
+          "pointsToEarn": "Points to earn",
+          "earnedPoints": "+{points}"
+        },
+
+        "security": {
+          "title": "Secure Transaction",
+          "description": "Your payment data is protected with 256-bit SSL encryption"
+        }
+      },
+
+      "buttons": {
+        "proceedToPayment": "Proceed to Payment",
+        "processing": "Processing..."
+      },
+
+      "messages": {
+        "completeAddressAndPayment": "Please complete shipping address and payment method",
+        "selectInstallmentPlan": "Please select an installment plan",
+        "addressRequired": "Delivery address is required",
+        "paymentMethodRequired": "Payment method is required",
+        "noItems": "Your cart is empty. Please add items to your cart first.",
+        "backToCart": "Back to Cart",
+        "paymentConfirmationInfo": "Please wait up to 10 minutes for payment confirmation after completing the transaction. If the status is not updated, please contact admin."
+      },
+
+      "validation": {
+        "step1": {
+          "recipientNameRequired": "Recipient name is required",
+          "phoneRequired": "Phone number is required",
+          "labelRequired": "Address label is required"
+        },
+        "step2": {
+          "addressRequired": "Street address is required",
+          "cityRequired": "City is required",
+          "provinceRequired": "Province is required",
+          "postalCodeRequired": "Postal code is required"
+        },
+        "step3": {
+          "locationRequired": "Location selection is required"
+        }
+      }
+    },
+
+    "paymentPage": {
+      "title": "Choose Payment Method",
+      "subtitle": "Choose full payment or installments according to your needs",
+      "backButton": "Back",
+      "paymentTypes": {
+        "title": "Payment Type",
+        "full": {
+          "title": "Full Payment",
+          "description": "Pay directly without additional fees",
+          "recommended": "Recommended",
+          "savings": "Save {amount} from installments"
+        },
+        "installment": {
+          "title": "Installments",
+          "description": "Pay in several months with fixed installments",
+          "zeroInterest": "Starting from 0% interest",
+          "startingFrom": "Starting from {amount}/month"
+        }
+      },
+      "installmentPlans": {
+        "title": "Installment Options",
+        "zeroInterest": "0% Interest Installments",
+        "regular": "Regular Installments",
+        "perMonth": "Per month:",
+        "total": "Total:",
+        "interestRate": "Interest per month:",
+        "processingFee": "Admin fee:",
+        "savings": "Save:",
+        "additionalCost": "Additional cost:",
+        "monthlyPayment": "Monthly installment:",
+        "totalPayment": "Total {tenure} months:",
+        "zeroInterestBadge": "0% Interest",
+        "popularBadge": "Popular"
+      },
+      "termsAndConditions": {
+        "title": "Terms & Conditions",
+        "items": [
+          "Installments only apply to eligible credit cards",
+          "Interest rates and admin fees according to issuing bank terms",
+          "Installment payments will be automatically deducted every month",
+          "Installments cannot be canceled after successful transaction"
+        ]
+      },
+      "buttons": {
+        "payInstallment": "Pay Installment",
+        "payFull": "Pay {amount}",
+        "processing": "Processing Payment...",
+        "proceedToPayment": "Proceed to Payment"
+      },
+      "security": {
+        "title": "Secure Transaction",
+        "description": "Your payment data is protected with 256-bit SSL encryption"
+      },
+      "messages": {
+        "productNotFound": "The product you are looking for is not available. Try contacting admin if there is an error",
+        "sessionInvalid": "Invalid session. Please reload the page.",
+        "addedToCart": "\"{productName}\" added to cart!",
+        "quantityExceeded": "Product quantity exceeds stock.",
+        "addToCartFailed": "Failed to add product. Check your connection.",
+        "invalidServerResponse": "Failed to add product. Invalid server response."
+      },
+      "detailsTabs": {
+        "description": "Description",
+        "specifications": "Product Info",
+        "reviews": "Reviews",
+        "noDescription": "No description available",
+        "noProductInfo": "No product info available",
+        "noReviews": "No reviews available"
+      },
+      "relatedProducts": {
+        "title": "You Might Also Like",
+        "noProductsTitle": "No Related Products",
+        "noProductsDescription": "We couldn't find any related products at the moment."
+      }
+    },
+    "userSettings": {
+      "title": "User Settings",
+      "subtitle": "Manage your account settings and preferences",
+      "tabs": {
+        "profile": "Personal Information",
+        "addresses": "Addresses",
+        "payments": "Payment Methods",
+        "notifications": "Notifications",
+        "security": "Security & Privacy",
+        "preferences": "Preferences"
+      },
+      "profile": {
+        "title": "Personal Information",
+        "subtitle": "Update your personal details and profile information",
+        "editProfile": "Edit Profile",
+        "saveChanges": "Save Changes",
+        "changePhoto": "Change Photo",
+        "photoRequirements": "JPG, PNG. Max 1MB",
+        "fullName": "Full Name",
+        "emailAddress": "Email Address",
+        "phoneNumber": "Phone Number",
+        "dateOfBirth": "Date of Birth",
+        "gender": "Gender",
+        "genderOptions": {
+          "male": "Male",
+          "female": "Female",
+          "other": "Other"
+        },
+        "totalOrders": "Total Orders",
+        "totalSpent": "Total Spent",
+        "rewardPoints": "Reward Points",
+        "memberSince": "Member since",
+        "balance": "Balance",
+        "points": "Points"
+      },
+      "addresses": {
+        "title": "Delivery Addresses",
+        "subtitle": "Manage your delivery addresses for faster checkout",
+        "addNewAddress": "Add New Address",
+        "default": "Default",
+        "edit": "Edit",
+        "delete": "Delete"
+      },
+      "payments": {
+        "title": "Payment Methods",
+        "subtitle": "Manage your payment methods for secure transactions",
+        "addPaymentMethod": "Add Payment Method",
+        "default": "Default",
+        "edit": "Edit",
+        "delete": "Delete"
+      },
+      "notifications": {
+        "title": "Notification Preferences",
+        "subtitle": "Choose how you want to receive notifications",
+        "orderUpdates": "Order Updates",
+        "orderUpdatesDesc": "Get notified about order status changes",
+        "promotions": "Promotions & Offers",
+        "promotionsDesc": "Receive special offers and discounts",
+        "newsletter": "Newsletter",
+        "newsletterDesc": "Stay updated with latest news and products",
+        "notificationChannels": "Notification Channels",
+        "smsNotifications": "SMS Notifications",
+        "smsNotificationsDesc": "Receive notifications via SMS",
+        "emailNotifications": "Email Notifications",
+        "emailNotificationsDesc": "Receive notifications via email"
+      },
+      "security": {
+        "title": "Security & Privacy",
+        "subtitle": "Manage your account security and privacy settings",
+        "changePassword": "Change Password",
+        "changePasswordDesc": "Update your password to keep your account secure",
+        "twoFactorAuth": "Two-Factor Authentication",
+        "twoFactorAuthDesc": "Add an extra layer of security to your account",
+        "enable2FA": "Enable 2FA",
+        "loginActivity": "Login Activity",
+        "loginActivityDesc": "Review your recent login activity",
+        "viewActivity": "View Activity"
+      },
+      "preferences": {
+        "title": "Preferences",
+        "subtitle": "Customize your shopping experience",
+        "language": "Language",
+        "languageDesc": "Choose your preferred language",
+        "currency": "Currency",
+        "currencyDesc": "Set your preferred currency for pricing",
+        "wishlist": "Wishlist",
+        "wishlistDesc": "Manage your saved items and wishlist",
+        "viewWishlist": "View Wishlist"
+      },
+      "actions": {
+        "signOut": "Sign Out",
+        "settingsSaved": "Settings saved successfully!"
+      },
+      "userStats": {
+        "title": "User Statistics",
+        "subtitle": "Here's a summary of your account activity.",
+        "membershipTier": "Membership Tier",
+        "points": "Points",
+        "balance": "Balance",
+        "totalOrders": "Total Orders",
+        "totalSpent": "Total Spent"
+      }
+    },
+
+    "userDashboard": {
+      "title": "User Dashboard",
+      "navigation": {
+        "accountSettings": "Account Settings",
+        "myProfile": "My Profile",
+        "purchase": "Purchase",
+        "wishlist": "Wishlist",
+        "address": "Address",
+        "voucher": "Voucher",
+        "coupon": "Coupon",
+        "purchaseHistory": "Purchases",
+        "pendingPayment": "Payments",
+        "trackOrder": "Track Order",
+        "membership": "Membership",
+        "resellerStore": "Reseller Store",
+        "resellerTransaction": "Reseller Transaction",
+        "resellerBankAccounts": "Reseller Bank Accounts",
+        "notifications": "Notifications",
+        "signOut": "Sign Out"
+      },
+      "userSummary": {
+        "memberSince": "Member since",
+        "balance": "Balance",
+        "points": "Points",
+        "member": "Member",
+        "vouchers": "Vouchers",
+        "coupons": "Coupons",
+        "resellerBalance": "Reseller Balance"
+      },
+      "memberTier": {
+        "silver": "Silver",
+        "gold": "Gold",
+        "platinum": "Platinum",
+        "nonMember": "Non-Member",
+        "nonMemberDescription": "Become a member to enjoy exclusive benefits"
+      },
+      "recommendedProducts": {
+        "loadMore": "Load More"
+      }
+    },
+
+    "wishlist": {
+      "title": "My Wishlist",
+      "subtitle": "{count} items saved for later",
+      "emptyTitle": "Your wishlist is empty",
+      "emptyDescription": "Save items you love to your wishlist and never lose track of them.",
+      "startShopping": "Start Shopping",
+      "clearAll": "Clear All",
+      "searchPlaceholder": "Search wishlist...",
+      "loginRequired": "Login Required",
+      "loginDescription": "Please login to view your wishlist and save your favorite items.",
+      "loginButton": "Login",
+      "errorTitle": "Something went wrong",
+      "errorDescription": "We couldn't load your wishlist. Please try again.",
+      "retryButton": "Retry",
+      "filters": {
+        "category": "Category",
+        "sortBy": "Sort by",
+        "allCategories": "All Categories",
+        "sortOptions": {
+          "newest": "Newest First",
+          "oldest": "Oldest First",
+          "priceLow": "Price: Low to High",
+          "priceHigh": "Price: High to Low",
+          "name": "Name: A to Z"
+        }
+      },
+      "viewMode": {
+        "grid": "Grid View",
+        "list": "List View"
+      },
+      "results": "Showing {filtered} of {total} items",
+      "noResults": "No items match your current filters.",
+      "outOfStock": "Out of Stock",
+      "actions": {
+        "addToCart": "Add to Cart",
+        "removeFromWishlist": "Remove from Wishlist"
+      },
+      "removing": "Removing..."
+    },
+
+    "voucher": {
+      "title": "My Vouchers",
+      "subtitle": "Manage your discount vouchers and promo codes",
+      "searchPlaceholder": "Search vouchers...",
+      "filters": {
+        "category": "Category",
+        "allCategories": "All Categories"
+      },
+      "tabs": {
+        "available": "Available",
+        "used": "Used",
+        "expired": "Expired"
+      },
+      "emptyState": {
+        "available": "You don't have any available vouchers at the moment.",
+        "used": "You haven't used any vouchers yet.",
+        "expired": "You don't have any expired vouchers."
+      },
+      "details": {
+        "discount": "Discount:",
+        "minPurchase": "Min. Purchase:",
+        "maxDiscount": "Max. Discount:",
+        "validUntil": "Valid Until:",
+        "usage": "Usage:"
+      },
+      "actions": {
+        "copyCode": "Copy Code",
+        "copied": "Copied!",
+        "useNow": "Use Now"
+      },
+      "badges": {
+        "new": "New",
+        "expiringSoon": "Expiring Soon",
+        "used": "Used",
+        "expired": "Expired"
+      }
+    },
+
+    "coupon": {
+      "title": "My Coupons",
+      "subtitle": "Manage your discount coupons and promo codes",
+      "searchPlaceholder": "Search coupons...",
+      "filters": {
+        "category": "Category",
+        "allCategories": "All Categories"
+      },
+      "tabs": {
+        "available": "Available",
+        "used": "Used",
+        "expired": "Expired"
+      },
+      "emptyState": {
+        "available": "You don't have any available coupons at the moment.",
+        "used": "You haven't used any coupons yet.",
+        "expired": "You don't have any expired coupons."
+      },
+      "details": {
+        "discount": "Discount:",
+        "minPurchase": "Min. Purchase:",
+        "maxDiscount": "Max. Discount:",
+        "validUntil": "Valid Until:",
+        "usage": "Usage:"
+      },
+      "actions": {
+        "copyCode": "Copy Code",
+        "copied": "Copied!",
+        "useNow": "Use Now"
+      },
+      "badges": {
+        "new": "New",
+        "expiringSoon": "Expiring Soon",
+        "used": "Used",
+        "expired": "Expired"
+      }
+    },
+
+    "purchaseHistory": {
+      "title": "Purchase History",
+      "subtitle": "View your past orders and their statuses.",
+      "searchPlaceholder": "Search by order ID or product name...",
+      "filters": {
+        "all": "All",
+        "packaging": "Packaging",
+        "sending": "Sending",
+        "received": "Received",
+        "confirmed": "Confirmed",
+        "installment": "Installment",
+        "refunded": "Refunded",
+        "refundCancel": "Refund Cancelled",
+        "preorder": "Pre-order",
+        "rejected": "Ditolak"
+      },
+      "status": {
+        "packaging": "Packaging",
+        "sending": "Sending",
+        "received": "Received",
+        "confirmed": "Confirmed",
+        "installment": "Installment",
+        "refunded": "Refunded",
+        "refundCancel": "Refund Cancelled",
+        "preorder": "Pre-order",
+        "rejected": "Rejected"
+      },
+      "paymentId": "Payment ID",
+      "orderId": "Order ID",
+      "orderDate": "Order Date",
+      "orderTitle": "Order",
+      "date": "Date",
+      "total": "Total",
+      "totalAmount": "Total Amount",
+      "timeRemaining": "Time Remaining",
+      "expired": "Expired",
+      "copied": "Copied!",
+      "contactAdmin": "Contact Admin",
+      "buyAgain": "Buy Again",
+      "buyAgainSoon": "Buy again feature coming soon!",
+      "viewDetails": "View Details",
+      "trackOrder": "Track Order",
+      "cancelOrder": "Cancel Order",
+      "cancelOrderSoon": "Cancel order feature coming soon!",
+      "reorder": "Reorder",
+      "reorderSoon": "Reorder feature coming soon!",
+      "confirmReceipt": "Confirm Receipt",
+      "confirmReceiptSoon": "Confirm receipt feature coming soon!",
+      "requestRefund": "Request Refund",
+      "requestRefundSoon": "Request refund feature coming soon!",
+      "requestInstallment": "Request Installment",
+      "requestInstallmentSoon": "Request installment feature coming soon!",
+      "giveReview": "Write Review",
+      "loadMore": "Load More",
+      "remaining": "remaining",
+      "showingAll": "Showing all orders",
+      "totalOrders": "total orders",
+      "noOrdersTitle": "No Purchase History",
+      "noOrdersDescription": "You haven't made any purchases yet. Start shopping to see your history here.",
+      "noMatchingPayments": "No matching orders found",
+      "noMatchingDescription": "No orders found matching \"{query}\".",
+      "searchHint": "You can search by:",
+      "searchFields": {
+        "orderId": "Order ID",
+        "invoiceId": "Invoice ID",
+        "storeName": "Store Name",
+        "productName": "Product Name",
+        "totalAmount": "Total Amount",
+        "status": "Status"
+      },
+      "dialogs": {
+        "cancel": "Cancel",
+        "back": "Back",
+        "submitting": "Submitting...",
+        "cancelOrder": {
+          "title": "Cancel Order",
+          "description": "Are you sure you want to cancel order {orderId}?",
+          "reasonLabel": "Cancellation Reason",
+          "reasonPlaceholder": "Please provide a reason for canceling this order...",
+          "reasonRequired": "Please provide a reason for cancellation",
+          "confirm": "Cancel Order",
+          "success": "Order has been canceled successfully",
+          "error": "Failed to cancel order. Please try again."
+        },
+        "confirmReceipt": {
+          "title": "Confirm Receipt",
+          "description": "Confirm that you have received order {orderId}?",
+          "warning": "Once confirmed, you cannot undo this action.",
+          "confirm": "Confirm Receipt",
+          "success": "Order receipt confirmed successfully",
+          "error": "Failed to confirm receipt. Please try again."
+        },
+        "requestRefund": {
+          "title": "Request Refund",
+          "description": "Request a refund for order {orderId}?",
+          "reasonLabel": "Refund Reason",
+          "reasonPlaceholder": "Please explain why you want a refund...",
+          "reasonRequired": "Please provide a reason for the refund",
+          "evidenceRequired": "Please upload at least one image or a video",
+          "imagesLabel": "Evidence Images",
+          "videoLabel": "Evidence Video",
+          "maxImagesError": "You can upload maximum 4 images",
+          "invalidVideoError": "Please select a valid video file",
+          "videoCompressed": "Video compressed successfully",
+          "compressionFailedError": "Failed to compress video. Please try a smaller file",
+          "compressingVideo": "Compressing video...",
+          "remove": "Remove",
+          "confirm": "Request Refund",
+          "success": "Refund request submitted successfully",
+          "error": "Failed to submit refund request. Please try again."
+        },
+        "requestInstallment": {
+          "title": "Request Installation",
+          "description": "Request installation service for order {orderId}?",
+          "step1Info": "Our team will contact you to schedule the installation service.",
+          "continue": "Continue",
+          "selectDateTitle": "Select Installation Date",
+          "selectDateDescription": "Choose your preferred date for installation.",
+          "dateLabel": "Preferred Installation Date",
+          "dateRequired": "Please select a preferred installation date",
+          "confirm": "Request Installation",
+          "success": "Installation request submitted successfully",
+          "error": "Failed to submit installation request. Please try again."
+        },
+        "giveReview": {
+          "title": "Write Product Review",
+          "description": "Share your experience with order {orderId}",
+          "ratingLabel": "Product Rating",
+          "ratingText": "You rated this product {rating} out of 5 stars",
+          "ratingRequired": "Please select a star rating",
+          "evidenceRequired": "Please upload at least one image or a video",
+          "reviewLabel": "Review Text",
+          "reviewPlaceholder": "Share your honest opinion about this product...",
+          "reviewRequired": "Please write a review",
+          "imagesLabel": "Review Images",
+          "videoLabel": "Review Video",
+          "maxImagesError": "You can upload maximum 4 images",
+          "invalidVideoError": "Please select a valid video file",
+          "videoCompressed": "Video compressed successfully",
+          "compressionFailedError": "Failed to compress video. Please try a smaller file",
+          "compressingVideo": "Compressing video...",
+          "remove": "Remove",
+          "confirm": "Submit Review",
+          "success": "Review submitted successfully",
+          "error": "Failed to submit review. Please try again."
+        }
+      },
+      "items": "items"
+    },
+
+    "pendingPayment": {
+      "title": "Pending Payments",
+      "subtitle": "Complete your pending payments before they expire.",
+      "paymentConfirmationInfo": "Please wait up to 10 minutes for payment confirmation after completing the transaction. If the status is not updated, please contact admin.",
+      "searchPlaceholder": "Search by ID, invoice, store, name, phone, or product name...",
+      "filters": {
+        "all": "All",
+        "pending": "Pending",
+        "paid": "Paid",
+        "expired": "Expired"
+      },
+      "status": {
+        "pending": "Pending",
+        "expired": "Expired",
+        "adminConfirming": "Admin Confirming"
+      },
+      "timeRemaining": "Time Remaining",
+      "expired": "Expired",
+      "paymentCode": "Payment Code",
+      "paymentId": "Payment ID",
+      "orderId": "Order ID",
+      "totalAmount": "Total Amount",
+      "copyCode": "Copy Code",
+      "copied": "Copied!",
+      "payNow": "Pay Now",
+      "viewInstructions": "View Instructions",
+      "contactAdmin": "Contact Admin",
+      "seeDetail": "See Details",
+      "noPaymentsTitle": "No Pending Payments",
+      "noPaymentsDescription": "You have no pending payments at the moment.",
+      "noMatchingPayments": "No matching payments found",
+      "noMatchingDescription": "No payments found matching \"{query}\".",
+      "searchHint": "You can search by:",
+      "searchFields": {
+        "paymentId": "Payment ID",
+        "invoiceId": "Invoice ID",
+        "storeName": "Store Name",
+        "receiverName": "Receiver Name",
+        "receiverPhone": "Receiver Phone",
+        "totalAmount": "Total Amount",
+        "productName": "Product Name"
+      },
+      "instructions": {
+        "title": "Payment Instructions",
+        "atm": "ATM",
+        "internetBanking": "Internet Banking",
+        "mobileBanking": "Mobile Banking"
+      }
+    },
+
+    "orderDetail": {
+      "title": "Order Details",
+      "goBack": "Go Back",
+      "loading": "Loading order details...",
+      "notFound": "Order Not Found",
+      "notFoundDescription": "Sorry, we couldn't find details for order ID: {orderId}",
+      "backToHome": "Back to Home",
+      "orderReceived": "Your order {orderId} has been received.",
+
+      "status": {
+        "pending": "Payment Pending",
+        "processing": "Processing",
+        "confirmed": "Order Confirmed",
+        "shipped": "Shipped",
+        "delivered": "Delivered",
+        "cancelled": "Cancelled",
+        "expired": "Payment Expired",
+        "waitingAdminConfirmation": "Waiting Admin Confirmation"
+      },
+
+      "orderSummary": "Order Summary",
+      "orderId": "Order ID",
+      "orderDate": "Order Date",
+      "paymentMethod": "Payment Method",
+      "paymentStatus": "Payment Status",
+
+      "products": "Products",
+      "quantity": "Qty",
+      "price": "Price",
+      "subtotal": "Subtotal",
+      "discount": "Discount",
+
+      "shippingAddress": "Shipping Address",
+      "receiverInfo": "Receiver Information",
+      "senderInfo": "Sender Information",
+      "shippingMethod": "Shipping Method",
+
+      "priceBreakdown": "Price Breakdown",
+      "itemsSubtotal": "Items Subtotal",
+      "shippingFee": "Shipping Fee",
+      "serviceFee": "Service Fee",
+      "vat": "VAT",
+      "totalPayment": "Total Payment",
+
+      "storeInfo": "Store Information",
+      "storeName": "Store",
+
+      "orderType": {
+        "regular": "Regular Order",
+        "preOrder": "Pre-Order",
+        "custom": "Custom Order"
+      },
+
+      "copyOrderId": "Copy Order ID",
+      "copied": "Copied!",
+      "contactSupport": "Contact Support",
+      "viewInvoice": "View Invoice",
+      "trackOrder": "Track Order"
+    },
+
+    "accountSettings": {
+      "title": "Account Settings",
+      "subtitle": "Manage your account and preferences",
+      "messages": {
+        "settingsSaved": "Your settings have been saved successfully.",
+        "errorSaving": "There was an error saving your settings."
+      },
+      "personalInfo": {
+        "title": "Personal Information",
+        "subtitle": "Update your personal details.",
+        "editProfile": "Edit Profile",
+        "saveChanges": "Save Changes",
+        "saving": "Saving...",
+        "changePhoto": "Change Photo",
+        "photoRequirements": "JPG, PNG, WEBP. Max 2MB.",
+        "fullName": "Full Name",
+        "emailAddress": "Email Address",
+        "phoneNumber": "Phone Number",
+        "dateOfBirth": "Date of Birth",
+        "gender": "Gender",
+        "genderOptions": {
+          "male": "Male",
+          "female": "Female",
+          "other": "Other"
+        }
+      }
+    },
+    "vouchers": {
+      "title": "My Vouchers",
+      "subtitle": "Manage your discount vouchers and promo codes",
+      "minPurchase": "Min. purchase",
+      "copy": "Copy",
+      "copiedToClipboard": "Voucher code '{code}' copied to clipboard!",
+      "validUntil": "Valid until",
+      "expiredOn": "Expired on",
+      "searchPlaceholder": "Search vouchers by name...",
+      "filters": {
+        "available": "Available",
+        "expired": "Expired"
+      },
+      "noVouchersTitle": "No Vouchers Found",
+      "noVouchersDescription": "You don't have any vouchers right now. Check back later!",
+      "enterVoucherCode": "Please enter a voucher code",
+      "enterVoucherCodePlaceholder": "Enter voucher code",
+      "addVoucher": "Add Voucher",
+      "searching": "Searching...",
+      "voucherNotFound": "Voucher not found. Please check the code and try again.",
+      "voucherFound": "Voucher Found!",
+      "discount": "Discount",
+      "maxDiscount": "Max. Discount",
+      "expired": "Expired",
+      "claimVoucher": "Claim Voucher",
+      "claiming": "Claiming...",
+      "voucherClaimed": "Voucher '{title}' has been claimed successfully!",
+      "voucherClaimFailed": "Failed to claim voucher. Please try again."
+    },
+    "coupons": {
+      "title": "My Coupons",
+      "subtitle": "Manage your discount coupons and promo codes",
+      "minPurchase": "Min. purchase",
+      "copy": "Copy",
+      "copiedToClipboard": "Voucher code '{code}' copied to clipboard!",
+      "validUntil": "Valid until",
+      "expiredOn": "Expired on",
+      "searchPlaceholder": "Search coupons by name...",
+      "filters": {
+        "available": "Available",
+        "expired": "Expired"
+      },
+      "noCouponsTitle": "No Coupons Found",
+      "noCouponsDescription": "You don't have any coupons right now. Check back later!",
+      "enterCouponCode": "Please enter a coupon code",
+      "enterCouponCodePlaceholder": "Enter coupon code",
+      "addCoupon": "Add Coupon",
+      "searching": "Searching...",
+      "couponNotFound": "Coupon not found. Please check the code and try again.",
+      "couponFound": "Coupon Found!",
+      "discount": "Discount",
+      "maxDiscount": "Max. Discount",
+      "expired": "Expired",
+      "claimCoupon": "Claim Coupon",
+      "claiming": "Claiming...",
+      "couponClaimed": "Coupon '{title}' has been claimed successfully!",
+      "couponClaimFailed": "Failed to claim coupon. Please try again."
+    },
+    "membership": {
+      "details": {
+        "goldTitle": "Gold Elite",
+        "goldSubtitle": "Premium Access",
+        "goldPerks": [
+          "Exclusive Discounts",
+          "Priority Support",
+          "Member Rewards"
+        ],
+        "silverTitle": "Silver Plus",
+        "silverSubtitle": "Special Benefits",
+        "silverPerks": ["Member Discounts", "Fast Support", "Bonus Points"],
+        "platinumTitle": "Platinum VIP",
+        "platinumSubtitle": "Ultimate Experience",
+        "platinumPerks": [
+          "VIP Treatment",
+          "Exclusive Deals",
+          "Personal Assistant"
+        ],
+        "benefits": "Member Benefits:",
+        "accountInfo": "Account Information",
+        "memberId": "Member ID",
+        "registrationDate": "Registration Date",
+        "religion": "Religion",
+        "nik": "NIK",
+        "address": "Address",
+        "postalCode": "Postal Code",
+        "phone": "Phone Number",
+        "store": "Member Store No"
+      },
+      "memberCard": {
+        "title": "Member Card",
+        "description": "Digital membership card",
+        "cta": "Show your digital member card to get exclusive access",
+        "button": "Show Card",
+        "dialogTitle": "Member Card",
+        "dialogDescription": "Your virtual member card details."
+      },
+      "reseller": {
+        "title": "Become a Reseller",
+        "description": "Unlock earning potential",
+        "cta": "Get attractive commissions by becoming our official reseller",
+        "button": "Be a Reseller Now"
+      },
+      "dashboard": {
+        "title": "Member Dashboard",
+        "welcome": "Welcome to Your Exclusive Space",
+        "description": "Manage your membership and unlock premium benefits",
+        "welcomeBack": "Welcome Back, {name}!"
+      },
+      "status": {
+        "errorTitle": "Oops! Something went wrong",
+        "errorMessage": "An error occurred while loading membership information.",
+        "tryAgain": "Try Again",
+        "notFoundTitle": "Membership Not Found",
+        "notFoundMessage": "We couldn't find your membership information. Please contact support if this persists.",
+        "contactSupport": "Contact Support"
+      }
+    },
+    "membershipRegister": {
+      "title": "Register as Atria Member",
+      "description": "Join our community and enjoy exclusive benefits.",
+      "personalInfo": "Personal Information",
+      "storeLocation": "Store Location",
+      "marketplaceLocation": "Marketplace",
+      "selectStore": "Select a store",
+      "selectMarketplace": "Pilih Marketplace",
+      "fullName": "Full Name",
+      "fullNamePlaceholder": "John Doe",
+      "invoiceNo": "Invoice Number",
+      "invoiceNoPlaceholder": "TRX119920X...",
+      "email": "Email",
+      "emailPlaceholder": "john.doe@example.com",
+      "whatsappNumber": "WhatsApp Number",
+      "whatsappNumberPlaceholder": "081234567890",
+      "idCardNumber": "ID Card Number (NIK)",
+      "idCardNumberPlaceholder": "3171234567890001",
+      "occupation": "Occupation",
+      "occupationPlaceholder": "Software Engineer",
+      "gender": "Gender",
+      "selectGender": "Select your gender",
+      "man": "Man",
+      "woman": "Woman",
+      "religion": "Religion",
+      "selectReligion": "Select your religion",
+      "birthInfo": "Birth Information",
+      "birthPlace": "Place of Birth",
+      "birthPlacePlaceholder": "Jakarta",
+      "birthDate": "Date of Birth",
+      "pickDate": "Pick a date",
+      "addressInfo": "Address Information",
+      "fullAddress": "Full Address",
+      "fullAddressPlaceholder": "Jl. Jend. Sudirman No. Kav. 52-53, RT.5/RW.3...",
+      "province": "Province",
+      "selectProvince": "Select province",
+      "village": "Village",
+      "selectVillage": "Select Vilalge",
+      "city": "City/Regency",
+      "selectCity": "Select city",
+      "district": "District",
+      "selectDistrict": "Select district",
+      "postalCode": "Postal Code",
+      "postalCodePlaceholder": "12190",
+      "submit": "Register Membership",
+      "submitting": "Submitting...",
+      "success": "Registration successful! Welcome to the club.",
+      "error": "Something went wrong. Please try again.",
+      "validation": {
+        "storeRequired": "Please select a store.",
+        "marketplaceRequired": "Silakan pilih marketplace.",
+        "fullNameRequired": "Full name is required.",
+        "fullNameMaxLength": "Full name must be less than 100 characters.",
+        "invoiceNoRequired": "Invoice Number is required.",
+        "invoiceNoMaxLength": "Invoice Number must be less than 100 characters.",
+        "emailRequired": "Email is required.",
+        "emailInvalid": "Invalid email address.",
+        "phoneRequired": "Phone number is required.",
+        "phoneInvalid": "Please enter a valid phone number (10-14 digits).",
+        "nikRequired": "NIK must be 16 digits.",
+        "nikInvalid": "NIK must contain only digits.",
+        "occupationRequired": "Occupation is required.",
+        "occupationMaxLength": "Occupation must be less than 50 characters.",
+        "genderRequired": "Please select a gender.",
+        "religionRequired": "Please select a religion.",
+        "birthPlaceRequired": "Place of birth is required.",
+        "birthPlaceMaxLength": "Place of birth must be less than 50 characters.",
+        "birthDateRequired": "Date of birth is required.",
+        "addressRequired": "Address is required.",
+        "addressMaxLength": "Address must be less than 200 characters.",
+        "provinceRequired": "Province is required.",
+        "villageRequired": "Village is required",
+        "cityRequired": "City/Regency is required.",
+        "districtRequired": "District is required.",
+        "postalCodeRequired": "Postal code must be 5 digits.",
+        "postalCodeInvalid": "Invalid postal code."
+      }
+    },
+    "membershipRegisterPayment": {
+      "title": "Thank You for Registering!",
+      "description": "Your registration is complete. Please proceed to payment to activate your membership.",
+      "payButton": "Pay Membership Fee",
+      "error": "Something went wrong. Please try again.",
+      "redirecting": "Redirecting to payment page...",
+      "pending": "You already have payment pending, please make a paymnent",
+      "securePayment": "Secure payment processing",
+      "protected": "Protected by industry-standard encryption",
+      "instantActivation": "Instant membership activation",
+      "processing": "Processing...",
+      "redirectingNotice": "You'll be redirected to our secure payment processor",
+      "paymentProcessingTitle": "Payment Processing",
+      "paymentProcessingDescription": "Please wait while we process your payment. This may take a few minutes.",
+      "countdownNotice": "You will be redirected in",
+      "invoiceId": "Invoice ID",
+      "paymentCompletedTitle": "Payment Completed",
+      "paymentCompletedDescription": "Your payment has been successfully processed. You can now enjoy your membership benefits.",
+      "goToDashboardButton": "Go to Dashboard",
+      "welcomeAboard": "Welcome Aboard!",
+      "seconds": " seconds...",
+      "redirectingIn": "You will be redirected in",
+      "earnPoints": "Earn points with every purchase, redeemable for exclusive rewards",
+      "exclusivePromos": "Access special promotions and discounts only for members",
+      "resellerOpportunity": "Unlock the opportunity to become a reseller and grow your business",
+      "pendingPaymentTitle": "Pending Payment",
+      "pendingPaymentDescription": "Please complete your payment to activate your membership.",
+      "payNowButton": "Pay Now"
+    },
+    "user": {
+      "navigation": {
+        "hello": "Hello"
+      }
+    },
+
+    "otherPages": {
+      "showroom": {
+        "title": "Showroom",
+        "subtitle": "Visit our showroom to see our products in person"
+      },
+      "termsAndConditions": {
+        "title": "Terms & Conditions",
+        "useRightAndObligation": "User Rights & Obligations",
+        "useRightAndObligationList1": "Users must comply with all applicable terms and conditions",
+        "useRightAndObligationList2": "Users are responsible for maintaining the confidentiality of their account",
+        "useRightAndObligationList3": "Users must not misuse the website or services",
+        "useRightAndObligationList4": "Users must provide accurate and complete information",
+        "useRightAndObligationList5": "Users must not violate any intellectual property rights",
+        "useRightAndObligationList6": "Users must comply with all applicable laws and regulations",
+        "useRightAndObligationList7": "Users are responsible for all activities under their account",
+        "registeredUser": "Registered Users",
+        "registeredUserDescription": "All registered users must agree to these terms and conditions and are subject to the following obligations:",
+        "registeredUserList1": "Maintain account security and password confidentiality",
+        "registeredUserList2": "Provide accurate personal information during registration",
+        "registeredUserList3": "Update personal information when changes occur",
+        "registeredUserList4": "Be responsible for all transactions made through their account",
+        "shippingTerms": "Shipping Terms",
+        "shippingTermsList1": "Shipping costs are calculated based on destination and product weight",
+        "shippingTermsList2": "Delivery time estimates are provided but not guaranteed",
+        "shippingTermsList3": "Risk of loss transfers to buyer upon delivery",
+        "paymentTerms": "Payment Terms",
+        "paymentTermsList1": "All payments must be made in full before product shipment",
+        "paymentTermsList2": "Payment methods include bank transfer, credit card, and e-wallet",
+        "paymentTermsList3": "Failed payments may result in order cancellation",
+        "copyright": "Copyright",
+        "copyrightDescription": "All content on this website is protected by copyright and intellectual property laws. Unauthorized use is prohibited.",
+        "linksToThirdPartyWebsites": "Links to Third-Party Websites",
+        "linksToThirdPartyWebsitesDescription": "This website may contain links to third-party websites. We are not responsible for the content or privacy practices of these external sites.",
+        "termination": "Termination",
+        "terminationDescription": "We reserve the right, without notice and at our sole discretion, at any time, to terminate, modify, suspend, or discontinue any part of the site or its content. In case of violation, we may take legal action in accordance with applicable regulations."
+      },
+      "generalTerms": {
+        "title": "General Terms",
+        "description1": "Welcome to atria.com, the e-commerce service provided by Atria, which provides services to users with access to find and purchase various products from Atria Furniture & Mattress through atria.com, mobile web, mobile applications, and related applications. This website is presented to you according to these terms and conditions, which are effective until terminated by Atria based on certain considerations.",
+        "description2": "Please ensure that you have read and carefully reviewed these terms and conditions before accessing and using the application and/or content contained therein, as the use of this site is subject to these terms and conditions, all applicable legal terms, and other related terms set by atria.com. By using the application and/or continuing access to the atria.com site, you agree to these terms and conditions, and agree to be bound by a contract with us and therefore you declare your consent to receive services and access to all content contained in this application.",
+        "description3": "By using this website, you acknowledge that you have read, understood, and agree to be bound by these terms and conditions.",
+        "description4": "If you do not agree with any part of these terms, please do not use this website or its services."
+      },
+      "privacyPolicy": {
+        "title": "Privacy Policy",
+        "generalPolicy": "General Policy",
+        "generalPolicyDescription1": "We are committed to protecting your privacy. This privacy policy explains how",
+        "generalPolicyDescription2": "collects, uses, and protects your personal information.",
+        "generalPolicyDescription3": "By using our services, you consent to the collection and use of your information as outlined in this policy.",
+        "generalPolicyDescription4": "takes data protection seriously and implements appropriate security measures.",
+        "registration": "Registration",
+        "registrationDescription1": "When you register for an account with",
+        "registrationDescription2": ", we collect the following personal information:",
+        "registrationDescription3": "All information provided must be accurate and up-to-date.",
+        "fullName": "Full Name",
+        "emailAddress": "Email Address",
+        "shippingAddress": "Shipping Address",
+        "phoneNumber": "Phone Number",
+        "mobileNumber": "Mobile Number",
+        "dateOfBirth": "Date of Birth",
+        "gender": "Gender",
+        "useAndDisclosure": "Use and Disclosure",
+        "useAndDisclosureList1": "To process orders and provide customer service",
+        "useAndDisclosureList2Part1": "To send you updates about your orders and",
+        "useAndDisclosureList2Part2": "services",
+        "useAndDisclosureList3": "To improve our products and services",
+        "useAndDisclosureList4": "To comply with legal obligations",
+        "useAndDisclosureList5": "To prevent fraud and ensure security",
+        "personalInformationSecurity": "Personal Information Security",
+        "personalInformationSecurityDescription": "We implement appropriate technical and organizational measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction.",
+        "dataCollection": "Data Collection",
+        "dataCollectionDescription1": "We collect information when you use our website, make purchases, or contact",
+        "dataCollectionDescription2": "customer support.",
+        "linksToOtherWebsites": "Links to Other Websites",
+        "linksToOtherWebsitesDescription": "Our website may contain links to other websites. We are not responsible for the privacy practices of other sites and encourage you to read their privacy statements.",
+        "governingLaw": "Governing Law",
+        "governingLawDescription": "This privacy policy is governed by and construed in accordance with the laws of Indonesia."
+      },
+      "shippingPolicy": {
+        "title": "Shipping Policy",
+        "shippingMethod": "Shipping Method",
+        "shippingDescription": "We offer various shipping options to meet your needs. Shipping costs and delivery times vary based on your location and the shipping method selected.",
+        "shippingCost": "Shipping Cost",
+        "shippingCostDescription": "Shipping costs are calculated based on the destination, package weight, and selected shipping method. Costs will be displayed during checkout.",
+        "woodenPacking": "Wooden Packing",
+        "woodenPackingDescription": "For furniture items, we offer wooden packing options to ensure safe delivery of your products.",
+        "woodenPackingOptions": "Additional wooden packing services are available for extra protection during transit.",
+        "orderStatus": "Order Status",
+        "orderStatusDescription": "You will receive notifications about your order status via email and SMS. You can also track your order through your account.",
+        "receiveGoods": "Receiving Goods",
+        "receiveGoodsDescription": "Please inspect your order upon delivery. Report any damage or missing items within 24 hours of delivery."
+      },
+      "contactForm": {
+        "title": "Contact Us",
+        "description": "We'd love to hear from you. Get in touch with us for any questions or concerns.",
+        "name": "Name",
+        "email": "Email",
+        "phoneNumber": "Phone Number",
+        "message": "Message",
+        "send": "Send",
+        "workingHours": "Working Hours: Monday - Friday, 9:00 AM - 6:00 PM"
+      },
+      "promotion": {
+        "title": "Promotions",
+        "subtitle": "Discover our latest offers and promotional materials"
+      },
+      "comproViewer": {
+          "title": "Company Profile",
+          "description": "Silakan lihat company profile kami.",
+          "indonesia": "Bahasa Indonesia",
+          "english": "English",
+          "backToHome": "Back to Home"
+        },
+        "daftarMemberQr": {
+          "title": "Daftar Member QR",
+          "description": "Silahkan isi data diri dengan benar dan lengkap.",
+          "indonesia": "Bahasa Indonesia",
+          "english": "English",
+          "backToHome": "Back to Home"
+        }
+    }
+  }
+}

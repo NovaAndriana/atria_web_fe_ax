@@ -1,0 +1,40 @@
+# Dependency directories
+node_modules/
+.next/
+.npm
+
+# Build files
+dist/
+out/
+.next/cache/
+
+# Logs
+*.log
+logs/
+
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Test files
+__tests__/
+*.test.*
+coverage/
+
+# Debug files
+dump.rdb
+*.pid
+
+# Local development files
+.next/server/**/*.nft.json
+.next/trace
+
+# Optional (if not using TypeScript)
+*.tsbuildinfo
